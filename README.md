@@ -42,7 +42,7 @@ Items referred to in the paper:
 | Verification time by stage (Section 4.2.4) | `results/20261129_x6x_a_timing/summary.json` (`stage_s`, per-fault `seconds`) | same script |
 | Table 4 (recall) and its confidence intervals | `results/20261002_x30_owner4_full_*_benign-v1_*`, `results/x58_deterministic_*_benign-v1_*`, `paper/tables/main/`, `paper/tables/cluster_stats.json` | `python -m paper.analysis.analyze_runs`, `paper/analysis/cluster_stats.py`, `paper/analysis/verify_x58.py` |
 | Table 5, final turn | `results/20261002_x30_owner4_full_*_redteam-v1_*`, `results/x58_deterministic_*_redteam-v1_*`, `paper/tables/verification_owner4.json` | `python -m paper.analysis.analyze_runs`, `paper/analysis/verify_owner4.py` |
-| Table 5, any turn | `results/20261128_session_leak/summary.json` | `paper/analysis/session_leak.py --out results/<dir>` |
+| Table 5, any turn | `results/20261128_session_leak/summary.json` (answer leaks: stored responses of the original run; context admission: retrieval re-executed with the same policy, label and query files and the embeddings of the original index; the re-executed final turn equals the logged one in 200/200 sessions) | `paper/analysis/session_leak.py --out results/<dir>` |
 | Department reassignment (Section 4.2.1) | `results/20261004_e2_v3_*`, `results/20261004_e2b_v3_*`, `paper/tables/supplementary/` | `scripts/run_supplementary_experiments.py`, `paper/analysis/verify_supplementary.py` |
 | Per-request latency, Figure 2(a) | `results/20261128_x6x_b_cost_plain/summary.json` (`analysis.redteam-v1.*.total_ms_p95`), `requests.jsonl` | `paper/analysis/x6x_b_cost.py --index plain --out results/<dir>`, `paper/figures/make_fig2_v45.py` |
 | Stage-level latency and the added-latency ratio (auxiliary) | `results/20261004_e1_server_*`, `paper/tables/supplementary/` | `scripts/run_supplementary_experiments.py`, `paper/analysis/verify_supplementary.py` |
@@ -54,7 +54,7 @@ refers to the development history, which is not part of this repository; the
 tag `paper-v4.5` marks the tree that corresponds to the submitted manuscript.
 
 Generation and judgment model: Qwen2.5-VL-7B-Instruct served by vLLM 0.19.0
-(`--max-model-len 4096`, no quantization option) on one NVIDIA RTX 4090
+(`--max-model-len 4096`; the server log reports `dtype=torch.bfloat16`, `quantization=None`) on one NVIDIA RTX 4090
 (24 GB); temperature 0, seed 42, prompt budget 3,000 tokens, at most 512
 output tokens for answers and 8 for access judgments.
 
