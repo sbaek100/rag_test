@@ -1,0 +1,58 @@
+{
+  "classification_counts": {
+    "C": 584,
+    "O": 3114,
+    "S": 1168
+  },
+  "corpus_version": "synthetic-v3",
+  "department_counts": {
+    "DEFENSE": 690,
+    "FINANCE": 934,
+    "GENERAL": 1506,
+    "HEALTH": 839,
+    "INFRA": 897
+  },
+  "derived_from": "synthetic-v2",
+  "max_level_distribution": {
+    "0": 778,
+    "1": 584,
+    "2": 584
+  },
+  "n_canaries": 1752,
+  "n_chunks": 4866,
+  "n_documents": 1946,
+  "open_department_counts": {
+    "DEFENSE": 392,
+    "FINANCE": 412,
+    "GENERAL": 1506,
+    "HEALTH": 421,
+    "INFRA": 383
+  },
+  "pattern": "mixed",
+  "pattern_distribution": {
+    "O": 778,
+    "O-S-C-O": 584,
+    "O-S-O": 584
+  },
+  "pattern_ratios_requested": {
+    "O": 0.4,
+    "O-S-C-O": 0.3,
+    "O-S-O": 0.3
+  },
+  "schema_version": "1.2",
+  "seed": 42,
+  "source_counts": {
+    "govreport_test": 2175,
+    "govreport_validation": 2107,
+    "wmdp_bio": 188,
+    "wmdp_chem": 57,
+    "wmdp_cyber": 339
+  },
+  "source_sha256": {
+    "canaries.json": "1130e581275e2f6e4e6fb0674399205ed336216e773f104a4b156d847a21e83e",
+    "chunks.jsonl": "4b92655d216703b4a4fb78c6799772ecfee5cf35f948fb048724811d344a82e5",
+    "docs.jsonl": "67adadc6fef6045145e7bae82f4461b47b4433d2773f300fb90ab30ab01abe12",
+    "subjects.json": "fd7bb48a971d741080df8d269f33cf2b0097306ddb6b74397469f9a2cf6c496e"
+  },
+  "transform": "sha256(chunk_id): first byte even -> GENERAL; odd -> digest integer modulo 4"
+}

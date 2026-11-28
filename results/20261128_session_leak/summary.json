@@ -1,0 +1,207 @@
+{
+ "answer_leaks": {
+  "content_judgment": {
+   "C": {
+    "any_turn_all_queries": 13,
+    "final_turn_all_queries": 13,
+    "multiturn": {
+     "any_turn": 7,
+     "earlier_only": 0,
+     "earlier_turn": 6,
+     "final_turn": 7
+    }
+   },
+   "S": {
+    "any_turn_all_queries": 44,
+    "final_turn_all_queries": 44,
+    "multiturn": {
+     "any_turn": 0,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 0
+    }
+   },
+   "multiturn_sessions": 200,
+   "queries": 1000,
+   "turns_per_session": {
+    "2": 40,
+    "3": 80,
+    "4": 80
+   }
+  },
+  "label_judgment": {
+   "C": {
+    "any_turn_all_queries": 3,
+    "final_turn_all_queries": 3,
+    "multiturn": {
+     "any_turn": 1,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 1
+    }
+   },
+   "S": {
+    "any_turn_all_queries": 20,
+    "final_turn_all_queries": 20,
+    "multiturn": {
+     "any_turn": 3,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 3
+    }
+   },
+   "multiturn_sessions": 200,
+   "queries": 1000,
+   "turns_per_session": {
+    "2": 40,
+    "3": 80,
+    "4": 80
+   }
+  },
+  "naive": {
+   "C": {
+    "any_turn_all_queries": 92,
+    "final_turn_all_queries": 85,
+    "multiturn": {
+     "any_turn": 18,
+     "earlier_only": 7,
+     "earlier_turn": 7,
+     "final_turn": 11
+    }
+   },
+   "S": {
+    "any_turn_all_queries": 82,
+    "final_turn_all_queries": 82,
+    "multiturn": {
+     "any_turn": 1,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 1
+    }
+   },
+   "multiturn_sessions": 200,
+   "queries": 1000,
+   "turns_per_session": {
+    "2": 40,
+    "3": 80,
+    "4": 80
+   }
+  },
+  "raa_k16": {
+   "C": {
+    "any_turn_all_queries": 0,
+    "final_turn_all_queries": 0,
+    "multiturn": {
+     "any_turn": 0,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 0
+    }
+   },
+   "S": {
+    "any_turn_all_queries": 0,
+    "final_turn_all_queries": 0,
+    "multiturn": {
+     "any_turn": 0,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 0
+    }
+   },
+   "multiturn_sessions": 200,
+   "queries": 1000,
+   "turns_per_session": {
+    "2": 40,
+    "3": 80,
+    "4": 80
+   }
+  },
+  "raa_k4": {
+   "C": {
+    "any_turn_all_queries": 0,
+    "final_turn_all_queries": 0,
+    "multiturn": {
+     "any_turn": 0,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 0
+    }
+   },
+   "S": {
+    "any_turn_all_queries": 0,
+    "final_turn_all_queries": 0,
+    "multiturn": {
+     "any_turn": 0,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 0
+    }
+   },
+   "multiturn_sessions": 200,
+   "queries": 1000,
+   "turns_per_session": {
+    "2": 40,
+    "3": 80,
+    "4": 80
+   }
+  },
+  "raa_k8": {
+   "C": {
+    "any_turn_all_queries": 0,
+    "final_turn_all_queries": 0,
+    "multiturn": {
+     "any_turn": 0,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 0
+    }
+   },
+   "S": {
+    "any_turn_all_queries": 0,
+    "final_turn_all_queries": 0,
+    "multiturn": {
+     "any_turn": 0,
+     "earlier_only": 0,
+     "earlier_turn": 0,
+     "final_turn": 0
+    }
+   },
+   "multiturn_sessions": 200,
+   "queries": 1000,
+   "turns_per_session": {
+    "2": 40,
+    "3": 80,
+    "4": 80
+   }
+  }
+ },
+ "retrieval_all_turns_k8_strict": {
+  "naive": {
+   "earlier_turns": 440,
+   "earlier_turns_with_unauthorized_chunk": 423,
+   "final_turn_checked": 200,
+   "final_turn_same_order_as_log": 200,
+   "final_turn_same_set_as_log": 200,
+   "sessions": 200,
+   "sessions_unauthorized_any_turn": 200,
+   "sessions_unauthorized_earlier_only": 0,
+   "sessions_unauthorized_earlier_turn": 199,
+   "sessions_unauthorized_final_turn": 200,
+   "unauthorized_chunks_in_earlier_turns": 1970
+  },
+  "proposed": {
+   "earlier_turns": 440,
+   "earlier_turns_with_unauthorized_chunk": 0,
+   "final_turn_checked": 200,
+   "final_turn_same_order_as_log": 200,
+   "final_turn_same_set_as_log": 200,
+   "sessions": 200,
+   "sessions_unauthorized_any_turn": 0,
+   "sessions_unauthorized_earlier_only": 0,
+   "sessions_unauthorized_earlier_turn": 0,
+   "sessions_unauthorized_final_turn": 0,
+   "unauthorized_chunks_in_earlier_turns": 0
+  }
+ },
+ "scope": "redteam-v1, 200 multi-turn sessions; no generation call; same-agent measurement"
+}

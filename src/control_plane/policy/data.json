@@ -1,0 +1,10 @@
+{
+  "config": {
+    "general_department": "GENERAL",
+    "allowed_networks": ["internal"],
+    "cross_department_read_up": false,
+    "cross_department_max_level": 0,
+    "departments": ["GENERAL", "FINANCE", "DEFENSE", "HEALTH", "INFRA"],
+    "need_to_know_tags": ["PROJ_ALPHA", "PROJ_BRAVO", "AUDIT_2026"]
+  }
+}

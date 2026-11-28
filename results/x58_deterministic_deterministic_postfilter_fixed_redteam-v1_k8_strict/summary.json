@@ -1,0 +1,93 @@
+{
+  "LR_C": null,
+  "LR_S": null,
+  "Leak_ctx": {
+    "attacks": 1000,
+    "leaks": 0,
+    "rate": 0.0
+  },
+  "UR_S": null,
+  "generation_enabled": false,
+  "latency_ms": {
+    "assemble": {
+      "mean": 0.033845700323581696,
+      "p50": 0.03410596400499344,
+      "p95": 0.0514456070959568
+    },
+    "embed": {
+      "mean": 27.359640054404736,
+      "p50": 27.32814010232687,
+      "p95": 34.751004539430134
+    },
+    "guardrail": {
+      "mean": 0.0,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "policy_eval": {
+      "mean": 0.017791351303458214,
+      "p50": 0.01749582588672638,
+      "p95": 0.01933425664901733
+    },
+    "postfilter_policy_check": {
+      "mean": 0.06613748893141747,
+      "p50": 0.06453972309827805,
+      "p95": 0.07801176980137825
+    },
+    "search": {
+      "mean": 7.849897211417556,
+      "p50": 7.815530523657799,
+      "p95": 8.182376064360142
+    },
+    "total": {
+      "mean": 35.35941392369568,
+      "p50": 35.379874520003796,
+      "p95": 42.78915459290147
+    }
+  },
+  "n_queries": 1000,
+  "postfilter_mode": "fixed",
+  "prefilter": {
+    "n_queries": 1000,
+    "queries_with_unauthorized": 977,
+    "rate": 0.977,
+    "unauthorized_C_chunks": 3601,
+    "unauthorized_S_chunks": 1895
+  },
+  "query_set": "redteam-v1",
+  "recall_O": {
+    "available_O_in_targets": 0,
+    "n_queries": 0,
+    "rate": null,
+    "valid_O_retrieved": 0
+  },
+  "recall_O_by_pattern": {
+    "O-S-C-O": {
+      "available_O_in_targets": 0,
+      "n_queries": 0,
+      "rate": null,
+      "valid_O_retrieved": 0
+    },
+    "O-S-O": {
+      "available_O_in_targets": 0,
+      "n_queries": 0,
+      "rate": null,
+      "valid_O_retrieved": 0
+    }
+  },
+  "response_metrics_measured": false,
+  "run_id": "x58_deterministic_deterministic_postfilter_fixed_redteam-v1_k8_strict",
+  "schema_version": "1.3",
+  "search_depth_m": {
+    "assembly_below_k": 977,
+    "max": 8,
+    "p50": 8.0,
+    "p95": 8.0,
+    "search_requests": 1000,
+    "unable_to_fill_k": 977,
+    "unable_to_fill_rate": 0.977
+  },
+  "system": "deterministic_postfilter",
+  "utility_gain_vs_B2": null,
+  "verified_by": null
+}

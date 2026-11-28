@@ -1,0 +1,25 @@
+{
+  "cross_department_SC_retrieved": 0,
+  "filter_compile": {
+    "p50": 0.09673647582530975,
+    "p95": 0.11579059064388274
+  },
+  "n_queries": 1000,
+  "policy_eval": {
+    "p50": 1.2422697618603706,
+    "p95": 1.8042788840830326
+  },
+  "queries_with_unauthorized_retrieval": 0,
+  "run_id": "20261004_e2b_v3_doclevel_redteam-v1_k8_relaxed",
+  "schema_version": "1.3",
+  "search": {
+    "p50": 2.928738482296467,
+    "p95": 3.545911330729723
+  },
+  "total": {
+    "p50": 4.424999468028545,
+    "p95": 5.177984107285738
+  },
+  "unauthorized_S_retrieved": 0,
+  "verified_by": "claude 2026-10-04"
+}

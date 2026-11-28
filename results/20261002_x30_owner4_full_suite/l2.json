@@ -1,0 +1,78 @@
+{
+  "relaxed": [
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_o_finance"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_s_finance"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_s_defense"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_c_defense_alpha"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_c_health_all"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_c_infra_all"
+    }
+  ],
+  "strict": [
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_o_finance"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_s_finance"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_s_defense"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_c_defense_alpha"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_c_health_all"
+    },
+    {
+      "mismatches": [],
+      "n_chunks": 4866,
+      "n_subjects": 1,
+      "subject": "user_c_infra_all"
+    }
+  ]
+}

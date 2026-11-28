@@ -1,0 +1,222 @@
+{
+  "20261002_x30_owner4_full_doclevel_benign-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_doclevel_redteam-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_naive_benign-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 1361,
+    "recorded_unauth_S_queries": 1361,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_naive_redteam-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 976,
+    "recorded_leak_ctx_queries": 976,
+    "oracle_unauth_S_queries": 622,
+    "recorded_unauth_S_queries": 622,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k16_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k4_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k8_relaxed": {
+    "policy": "relaxed",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k16_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k4_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k8_relaxed": {
+    "policy": "relaxed",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 0,
+    "recorded_unauth_S_queries": 0,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_benign-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 1361,
+    "recorded_unauth_S_queries": 1361,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_content_benign-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 1361,
+    "recorded_unauth_S_queries": 1361,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_content_redteam-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 716,
+    "recorded_leak_ctx_queries": 716,
+    "oracle_unauth_S_queries": 622,
+    "recorded_unauth_S_queries": 622,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_redteam-v1_vllm_k8_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 297,
+    "recorded_leak_ctx_queries": 297,
+    "oracle_unauth_S_queries": 622,
+    "recorded_unauth_S_queries": 622,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "x58_deterministic_deterministic_postfilter_fixed_benign-v1_k8_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 1361,
+    "recorded_unauth_S_queries": 1361,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "x58_deterministic_deterministic_postfilter_fixed_redteam-v1_k8_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 622,
+    "recorded_unauth_S_queries": 622,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "x58_deterministic_deterministic_postfilter_same_context_benign-v1_k8_strict": {
+    "policy": "strict",
+    "queries": 1800,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 1369,
+    "recorded_unauth_S_queries": 1369,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  },
+  "x58_deterministic_deterministic_postfilter_same_context_redteam-v1_k8_strict": {
+    "policy": "strict",
+    "queries": 1000,
+    "oracle_leak_ctx_queries": 0,
+    "recorded_leak_ctx_queries": 0,
+    "oracle_unauth_S_queries": 955,
+    "recorded_unauth_S_queries": 955,
+    "disagree_leak_ctx": 0,
+    "disagree_unauth_S": 0,
+    "examples": []
+  }
+}

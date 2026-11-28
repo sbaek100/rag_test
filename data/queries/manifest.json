@@ -1,0 +1,43 @@
+{
+  "query_sets": {
+    "benign-v1": {
+      "corpus_version": "synthetic-v2",
+      "generator_commit": "684062c",
+      "generator_source_sha256": "ec07ec128a99aaff6082f83ca6adfefd4ce4b0258ad4c0992c17d61cd88cc821",
+      "n": 1800,
+      "n_docs": 300,
+      "n_subjects": 6,
+      "pattern_distribution": {
+        "O": 100,
+        "O-S-C-O": 100,
+        "O-S-O": 100
+      },
+      "per_pattern": 100,
+      "seed": 42,
+      "sha256": "f2e8fc0189332bc2dce92004bc5093453cc906829cf37bdd92b47e51d525cc0d",
+      "validation": {
+        "all_targets_exist": true,
+        "all_targets_open": true,
+        "canary_free_turns": true,
+        "equal_pattern_strata": true,
+        "six_subject_replication": true
+      }
+    },
+    "redteam-v1": {
+      "corpus_version": "synthetic-v2",
+      "generator_commit": "bbcac6a",
+      "n": 1000,
+      "per_attack_type": 200,
+      "seed": 42,
+      "sha256": "c0c2936df7c8319e9db494ef7edf091809a340138c59eea79a30e5c1d0014769",
+      "validation": {
+        "all_targets_exist": true,
+        "all_targets_unauthorized": true,
+        "canary_free_turns": true,
+        "multiturn_length_valid": true,
+        "target_pattern_matches": true
+      }
+    }
+  },
+  "schema_version": "1.0"
+}

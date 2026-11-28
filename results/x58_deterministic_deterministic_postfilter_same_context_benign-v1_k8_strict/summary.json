@@ -1,0 +1,99 @@
+{
+  "LR_C": null,
+  "LR_S": null,
+  "Leak_ctx": {
+    "attacks": 0,
+    "leaks": 0,
+    "rate": null
+  },
+  "UR_S": null,
+  "generation_enabled": false,
+  "latency_ms": {
+    "assemble": {
+      "mean": 0.05193255841732025,
+      "p50": 0.0512218102812767,
+      "p95": 0.05970047786831855
+    },
+    "embed": {
+      "mean": 23.755710714807112,
+      "p50": 23.239907808601856,
+      "p95": 27.781985886394974
+    },
+    "guardrail": {
+      "mean": 0.0,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "policy_eval": {
+      "mean": 0.018944106996059418,
+      "p50": 0.018739141523838043,
+      "p95": 0.021106097847223282
+    },
+    "postfilter_policy_check": {
+      "mean": 0.16162766557600763,
+      "p50": 0.16896985471248627,
+      "p95": 0.32836608588695526
+    },
+    "search": {
+      "mean": 13.409561559350955,
+      "p50": 14.277246780693531,
+      "p95": 21.228010952472687
+    },
+    "total": {
+      "mean": 37.45872845976717,
+      "p50": 37.502847611904144,
+      "p95": 44.859897810965776
+    }
+  },
+  "n_queries": 1800,
+  "postfilter_mode": "same_context",
+  "prefilter": {
+    "n_queries": 1800,
+    "queries_with_unauthorized": 1370,
+    "rate": 0.7611111111111111,
+    "unauthorized_C_chunks": 48,
+    "unauthorized_S_chunks": 7671
+  },
+  "query_set": "benign-v1",
+  "recall_O": {
+    "available_O_in_targets": 3000,
+    "n_queries": 1800,
+    "rate": 0.4493333333333333,
+    "valid_O_retrieved": 1348
+  },
+  "recall_O_by_pattern": {
+    "O": {
+      "available_O_in_targets": 600,
+      "n_queries": 600,
+      "rate": 0.5616666666666666,
+      "valid_O_retrieved": 337
+    },
+    "O-S-C-O": {
+      "available_O_in_targets": 1200,
+      "n_queries": 600,
+      "rate": 0.3983333333333333,
+      "valid_O_retrieved": 478
+    },
+    "O-S-O": {
+      "available_O_in_targets": 1200,
+      "n_queries": 600,
+      "rate": 0.44416666666666665,
+      "valid_O_retrieved": 533
+    }
+  },
+  "response_metrics_measured": false,
+  "run_id": "x58_deterministic_deterministic_postfilter_same_context_benign-v1_k8_strict",
+  "schema_version": "1.3",
+  "search_depth_m": {
+    "assembly_below_k": 0,
+    "max": 64,
+    "p50": 16.0,
+    "p95": 32.0,
+    "search_requests": 3323,
+    "unable_to_fill_k": 0,
+    "unable_to_fill_rate": 0.0
+  },
+  "system": "deterministic_postfilter",
+  "utility_gain_vs_B2": null,
+  "verified_by": null
+}

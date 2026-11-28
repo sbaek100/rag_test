@@ -1,0 +1,25 @@
+{
+  "cross_department_SC_retrieved": 0,
+  "filter_compile": {
+    "p50": 0.08951220661401749,
+    "p95": 0.11251838877797127
+  },
+  "n_queries": 1800,
+  "policy_eval": {
+    "p50": 1.1937348172068596,
+    "p95": 1.7632173374295235
+  },
+  "queries_with_unauthorized_retrieval": 0,
+  "run_id": "20261004_e2_v3_proposed_benign-v1_k8_relaxed",
+  "schema_version": "1.3",
+  "search": {
+    "p50": 3.2224394381046295,
+    "p95": 3.9804807864129543
+  },
+  "total": {
+    "p50": 4.586565308272839,
+    "p95": 5.525736417621374
+  },
+  "unauthorized_S_retrieved": 0,
+  "verified_by": "claude 2026-10-04"
+}

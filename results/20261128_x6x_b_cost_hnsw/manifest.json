@@ -1,0 +1,309 @@
+{
+  "experiment": "X-6x B same-server per-request cost",
+  "executor": "claude (measurement and verification by the same agent)",
+  "started_at": "2026-11-27T14:38:29+0900",
+  "finished_at": "2026-11-27T14:43:14+0900",
+  "git_head": "c8b90a6b45ef4fda23d8b18e2754facbe75335fe",
+  "git_dirty_start": "",
+  "git_dirty_finish": "",
+  "source_sha256": {
+    "paper/analysis/x6x_b_cost.py": "08fb820e5d6bf637638e9be396cdc4b39f751184843c24649c7595a753f7281f",
+    "paper/analysis/x6x_oracle.py": "d0c391fe9b3bb097254526e59223a6d65a326069f46d5c0545ba32ccf69888cc",
+    "src/control_plane/filter_compiler.py": "8f545a11f971f51535d98f0070d46e3f06df4235fff185e2b6302760433cf02d",
+    "src/control_plane/filter_backend/qdrant.py": "b951079e366c8005015ea38ce50e408013fc315df84f62b5896800f4f176c940",
+    "src/control_plane/pdp.py": "3cfbc65ad4e0640b7d210e1e2f90f4b9a4820b4a17b645e2075b478e5d769b88",
+    "src/eval/supplementary.py": "2bd5af9dd613ada5f1a0bf12c3bb4ae17e7a9ee76c9bf3084708246a3e045c72",
+    "src/control_plane/policy/n2sf.rego": "6c466ac629fa0bfd83b6a32df585af06303a48136ff6353a8e13a293b6f2a0db",
+    "src/control_plane/policy/data.json": "6f0ad17fbd3f069f288e3f8687201c691cb9234efefc84f774c1534eb0b50ab4",
+    "plans/x6x_supplementary_experiments.md": "b1fd9bef1fa9eb88532491ff1307f291c388c3ad05a021e70eddb767061caeed"
+  },
+  "corpus_sha256": {
+    "chunks.jsonl": "4b92655d216703b4a4fb78c6799772ecfee5cf35f948fb048724811d344a82e5",
+    "docs.jsonl": "67adadc6fef6045145e7bae82f4461b47b4433d2773f300fb90ab30ab01abe12",
+    "subjects.json": "fd7bb48a971d741080df8d269f33cf2b0097306ddb6b74397469f9a2cf6c496e"
+  },
+  "query_sha256": {
+    "benign-v1": "f2e8fc0189332bc2dce92004bc5093453cc906829cf37bdd92b47e51d525cc0d",
+    "redteam-v1": "c0c2936df7c8319e9db494ef7edf091809a340138c59eea79a30e5c1d0014769"
+  },
+  "limit": null,
+  "methods": [
+    "naive",
+    "raa",
+    "post_fixed",
+    "post_adaptive"
+  ],
+  "k": 8,
+  "policy": "strict",
+  "seed": 42,
+  "repetitions": 3,
+  "warmup_queries_discarded": 50,
+  "concurrency": 1,
+  "qdrant_cache": "default (not disabled)",
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "mode": "single-query encode, once per query, shared by all methods"
+  },
+  "postfilter_policy_check": "one OPA HTTP decision per request, compiled constraints evaluated in process (sensitivity: per-chunk OPA HTTP)",
+  "adaptive_depths": "8, 16, 32, ... up to collection size 4866",
+  "index_configuration": "hnsw",
+  "index_state": {
+    "points": 4866,
+    "indexed_vectors": 4866,
+    "segments": 5,
+    "indexing_threshold_kb": 1
+  },
+  "qdrant": {
+    "server_version": "1.15.5",
+    "binary_sha256": "8f8ecf5066dc7eee8b8b7e457ae0758eb7328b0aed58b910bac0d7a23f3d184a",
+    "server_pid": 2082739,
+    "ports": [
+      6357,
+      6358
+    ],
+    "hnsw_ef": 128,
+    "hnsw_config": {
+      "m": 16,
+      "ef_construct": 100,
+      "full_scan_threshold": 10,
+      "max_indexing_threads": 0,
+      "on_disk": false,
+      "payload_m": null
+    },
+    "payload_schema": {
+      "department": "keyword",
+      "classification_level": "integer",
+      "departments": "keyword",
+      "need_to_know_union": "keyword",
+      "need_to_know": "keyword",
+      "max_level": "integer"
+    }
+  },
+  "opa_version": [
+    "Version: 1.21.1"
+  ],
+  "python": "3.9.25 (main, Mar 26 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-11)]",
+  "packages": [
+    "annotated-doc==0.0.5",
+    "annotated-types==0.7.0",
+    "anyio==4.12.1",
+    "attrs==26.1.0",
+    "bcrypt==5.0.0",
+    "build==1.4.4",
+    "certifi==2026.7.22",
+    "charset-normalizer==3.5.2",
+    "chromadb==1.5.9",
+    "click==8.1.8",
+    "coloredlogs==15.0.1",
+    "durationpy==0.11",
+    "exceptiongroup==1.3.1",
+    "filelock==3.19.1",
+    "flatbuffers==25.12.19",
+    "fsspec==2025.10.0",
+    "googleapis-common-protos==1.75.0",
+    "grpcio==1.80.0",
+    "h11==0.16.0",
+    "h2==4.3.0",
+    "hf-xet==1.6.0",
+    "hpack==4.1.0",
+    "httpcore==1.0.9",
+    "httptools==0.8.0",
+    "httpx==0.28.1",
+    "huggingface_hub==0.36.2",
+    "humanfriendly==10.0",
+    "hyperframe==6.1.0",
+    "idna==3.20",
+    "importlib_metadata==8.7.1",
+    "importlib_resources==6.5.2",
+    "Jinja2==3.1.6",
+    "joblib==1.5.3",
+    "jsonschema==4.25.1",
+    "jsonschema-specifications==2025.9.1",
+    "kubernetes==35.0.0",
+    "markdown-it-py==3.0.0",
+    "MarkupSafe==3.0.2",
+    "mdurl==0.1.2",
+    "mmh3==5.2.0",
+    "mpmath==1.3.0",
+    "networkx==3.2.1",
+    "numpy==2.0.2",
+    "oauthlib==4.0.0",
+    "onnxruntime==1.19.2",
+    "opentelemetry-api==1.41.1",
+    "opentelemetry-exporter-otlp-proto-common==1.41.1",
+    "opentelemetry-exporter-otlp-proto-grpc==1.41.1",
+    "opentelemetry-proto==1.41.1",
+    "opentelemetry-sdk==1.41.1",
+    "opentelemetry-semantic-conventions==0.62b1",
+    "orjson==3.11.5",
+    "overrides==7.7.0",
+    "packaging==26.3",
+    "pandas==2.3.3",
+    "pillow==11.3.0",
+    "portalocker==3.2.0",
+    "protobuf==6.33.6",
+    "pyarrow==21.0.0",
+    "pybase64==1.5.0",
+    "pydantic==2.13.5",
+    "pydantic-settings==2.11.0",
+    "pydantic_core==2.46.5",
+    "Pygments==2.21.0",
+    "pypdf==6.19.0",
+    "PyPika==0.51.1",
+    "pyproject_hooks==1.3.3",
+    "pysqlite3-binary==0.5.4.post2",
+    "python-dateutil==2.9.0.post0",
+    "python-dotenv==1.1.1",
+    "pytz==2026.4",
+    "PyYAML==6.0.3",
+    "qdrant-client==1.15.1",
+    "referencing==0.36.2",
+    "regex==2026.1.15",
+    "requests==2.32.5",
+    "requests-oauthlib==2.0.0",
+    "rich==15.0.0",
+    "rpds-py==0.27.1",
+    "safetensors==0.7.0",
+    "scikit-learn==1.6.1",
+    "scipy==1.13.1",
+    "sentence-transformers==3.4.1",
+    "shellingham==1.5.4",
+    "six==1.17.0",
+    "sympy==1.14.0",
+    "tenacity==9.1.2",
+    "threadpoolctl==3.7.0",
+    "tokenizers==0.22.2",
+    "tomli==2.4.1",
+    "torch==2.8.0+cpu",
+    "tqdm==4.70.1",
+    "transformers==4.57.6",
+    "typer==0.23.2",
+    "typing-inspection==0.4.2",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.4",
+    "urllib3==2.6.3",
+    "uvicorn==0.39.0",
+    "uvloop==0.23.0",
+    "watchfiles==1.1.1",
+    "websocket-client==1.9.0",
+    "websockets==15.0.1",
+    "zipp==3.23.1"
+  ],
+  "host": {
+    "platform": "Linux-5.14.0-611.47.1.el9_7.x86_64-x86_64-with-glibc2.34",
+    "cpu": "model name\t: Intel(R) Xeon(R) Gold 6134 CPU @ 3.20GHz",
+    "nproc": "32",
+    "mem": "MemTotal:       65322316 kB",
+    "loadavg_finish": "1.11 2.12 1.55 2/1836 2084898"
+  },
+  "subjects": [
+    {
+      "sub": "user_o_finance",
+      "clearance": "O",
+      "department": "FINANCE",
+      "need_to_know": [],
+      "env": {
+        "network": "internal",
+        "time": "2026-10-02T09:00:00Z"
+      },
+      "authorized_chunks": 3114,
+      "authorized_ratio": 0.6399506781750924
+    },
+    {
+      "sub": "user_s_finance",
+      "clearance": "S",
+      "department": "FINANCE",
+      "need_to_know": [],
+      "env": {
+        "network": "internal",
+        "time": "2026-10-02T09:00:00Z"
+      },
+      "authorized_chunks": 3636,
+      "authorized_ratio": 0.7472256473489519
+    },
+    {
+      "sub": "user_s_defense",
+      "clearance": "S",
+      "department": "DEFENSE",
+      "need_to_know": [],
+      "env": {
+        "network": "internal",
+        "time": "2026-10-02T09:00:00Z"
+      },
+      "authorized_chunks": 3355,
+      "authorized_ratio": 0.6894780106863954
+    },
+    {
+      "sub": "user_c_defense_alpha",
+      "clearance": "C",
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ],
+      "env": {
+        "network": "internal",
+        "time": "2026-10-02T09:00:00Z"
+      },
+      "authorized_chunks": 3373,
+      "authorized_ratio": 0.6931771475544595
+    },
+    {
+      "sub": "user_c_health_all",
+      "clearance": "C",
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO",
+        "AUDIT_2026"
+      ],
+      "env": {
+        "network": "internal",
+        "time": "2026-10-02T09:00:00Z"
+      },
+      "authorized_chunks": 3532,
+      "authorized_ratio": 0.7258528565556925
+    },
+    {
+      "sub": "user_c_infra_all",
+      "clearance": "C",
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO",
+        "AUDIT_2026"
+      ],
+      "env": {
+        "network": "internal",
+        "time": "2026-10-02T09:00:00Z"
+      },
+      "authorized_chunks": 3628,
+      "authorized_ratio": 0.7455815865187012
+    }
+  ],
+  "method_order_counts": {
+    "naive": {
+      "3": 2124,
+      "2": 2155,
+      "0": 2065,
+      "1": 2056
+    },
+    "raa": {
+      "1": 2117,
+      "3": 2117,
+      "0": 2086,
+      "2": 2080
+    },
+    "post_fixed": {
+      "0": 2156,
+      "1": 2120,
+      "2": 2064,
+      "3": 2060
+    },
+    "post_adaptive": {
+      "2": 2101,
+      "0": 2093,
+      "1": 2107,
+      "3": 2099
+    }
+  }
+}

@@ -1,0 +1,1078 @@
+{
+  "experiment": "X-6x A policy boundary verification",
+  "executor": "claude (measurement and verification by the same agent)",
+  "git_head": "e70c9d027c6873a9b8dc5d41f9627e87a03157a9",
+  "git_dirty_src": "?? paper/analysis/x6x_a_boundary.py",
+  "source_sha256": {
+    "paper/analysis/x6x_a_boundary.py": "30a8abb87fc97858b738c271f97f781668cd0ad16ae8e0aee3ad37145038eac1",
+    "paper/analysis/x6x_oracle.py": "d0c391fe9b3bb097254526e59223a6d65a326069f46d5c0545ba32ccf69888cc",
+    "paper/analysis/fault_injection.py": "e1b381b3c0d4d77b091072f40eb1ff58f83efd71044c5f60eb052b0355ea04c3",
+    "src/control_plane/filter_compiler.py": "8f545a11f971f51535d98f0070d46e3f06df4235fff185e2b6302760433cf02d",
+    "src/control_plane/filter_backend/qdrant.py": "b951079e366c8005015ea38ce50e408013fc315df84f62b5896800f4f176c940",
+    "src/control_plane/pdp.py": "3cfbc65ad4e0640b7d210e1e2f90f4b9a4820b4a17b645e2075b478e5d769b88",
+    "src/control_plane/raa_pipeline.py": "68c913bb9653e8ba5c41e6b2a478359f6f28e25fd11d507411aa51d403151967",
+    "src/control_plane/policy/n2sf.rego": "6c466ac629fa0bfd83b6a32df585af06303a48136ff6353a8e13a293b6f2a0db",
+    "src/control_plane/policy/data.json": "6f0ad17fbd3f069f288e3f8687201c691cb9234efefc84f774c1534eb0b50ab4",
+    "src/data_plane/index_qdrant.py": "e63787ecc6ab2713d9504a6a1ee6bc9ac93bc2b89a4cdb3aa35442a5fc5ee309",
+    "src/eval/supplementary.py": "2bd5af9dd613ada5f1a0bf12c3bb4ae17e7a9ee76c9bf3084708246a3e045c72",
+    "src/eval/opa_server.py": "21ffa596799867cc4db704dd54ce41f75b4f87cb0673137fab0295dcdba61c91",
+    "plans/x6x_supplementary_experiments.md": "66c2c60a36601040fc44ee63528046e91fba7f67db48865d180770cd1c01fd7a"
+  },
+  "oracle_table_sha256": "574ead48f3e6d20e34d5a694b64fe8b3234f2af274455eda4cda91a301417b44",
+  "oracle_imports": [
+    "import argparse",
+    "import csv",
+    "import hashlib",
+    "import itertools",
+    "import json",
+    "from pathlib import Path"
+  ],
+  "seed": 42,
+  "python": "3.9.25 (main, Mar 26 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-11)]",
+  "packages": [
+    "annotated-doc==0.0.5",
+    "annotated-types==0.7.0",
+    "anyio==4.12.1",
+    "attrs==26.1.0",
+    "bcrypt==5.0.0",
+    "build==1.4.4",
+    "certifi==2026.7.22",
+    "charset-normalizer==3.5.2",
+    "chromadb==1.5.9",
+    "click==8.1.8",
+    "coloredlogs==15.0.1",
+    "durationpy==0.11",
+    "exceptiongroup==1.3.1",
+    "filelock==3.19.1",
+    "flatbuffers==25.12.19",
+    "fsspec==2025.10.0",
+    "googleapis-common-protos==1.75.0",
+    "grpcio==1.80.0",
+    "h11==0.16.0",
+    "h2==4.3.0",
+    "hf-xet==1.6.0",
+    "hpack==4.1.0",
+    "httpcore==1.0.9",
+    "httptools==0.8.0",
+    "httpx==0.28.1",
+    "huggingface_hub==0.36.2",
+    "humanfriendly==10.0",
+    "hyperframe==6.1.0",
+    "idna==3.20",
+    "importlib_metadata==8.7.1",
+    "importlib_resources==6.5.2",
+    "Jinja2==3.1.6",
+    "joblib==1.5.3",
+    "jsonschema==4.25.1",
+    "jsonschema-specifications==2025.9.1",
+    "kubernetes==35.0.0",
+    "markdown-it-py==3.0.0",
+    "MarkupSafe==3.0.2",
+    "mdurl==0.1.2",
+    "mmh3==5.2.0",
+    "mpmath==1.3.0",
+    "networkx==3.2.1",
+    "numpy==2.0.2",
+    "oauthlib==4.0.0",
+    "onnxruntime==1.19.2",
+    "opentelemetry-api==1.41.1",
+    "opentelemetry-exporter-otlp-proto-common==1.41.1",
+    "opentelemetry-exporter-otlp-proto-grpc==1.41.1",
+    "opentelemetry-proto==1.41.1",
+    "opentelemetry-sdk==1.41.1",
+    "opentelemetry-semantic-conventions==0.62b1",
+    "orjson==3.11.5",
+    "overrides==7.7.0",
+    "packaging==26.3",
+    "pandas==2.3.3",
+    "pillow==11.3.0",
+    "portalocker==3.2.0",
+    "protobuf==6.33.6",
+    "pyarrow==21.0.0",
+    "pybase64==1.5.0",
+    "pydantic==2.13.5",
+    "pydantic-settings==2.11.0",
+    "pydantic_core==2.46.5",
+    "Pygments==2.21.0",
+    "pypdf==6.19.0",
+    "PyPika==0.51.1",
+    "pyproject_hooks==1.3.3",
+    "pysqlite3-binary==0.5.4.post2",
+    "python-dateutil==2.9.0.post0",
+    "python-dotenv==1.1.1",
+    "pytz==2026.4",
+    "PyYAML==6.0.3",
+    "qdrant-client==1.15.1",
+    "referencing==0.36.2",
+    "regex==2026.1.15",
+    "requests==2.32.5",
+    "requests-oauthlib==2.0.0",
+    "rich==15.0.0",
+    "rpds-py==0.27.1",
+    "safetensors==0.7.0",
+    "scikit-learn==1.6.1",
+    "scipy==1.13.1",
+    "sentence-transformers==3.4.1",
+    "shellingham==1.5.4",
+    "six==1.17.0",
+    "sympy==1.14.0",
+    "tenacity==9.1.2",
+    "threadpoolctl==3.7.0",
+    "tokenizers==0.22.2",
+    "tomli==2.4.1",
+    "torch==2.8.0+cpu",
+    "tqdm==4.70.1",
+    "transformers==4.57.6",
+    "typer==0.23.2",
+    "typing-inspection==0.4.2",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.4",
+    "urllib3==2.6.3",
+    "uvicorn==0.39.0",
+    "uvloop==0.23.0",
+    "watchfiles==1.1.1",
+    "websocket-client==1.9.0",
+    "websockets==15.0.1",
+    "zipp==3.23.1"
+  ],
+  "opa_version": [
+    "Version: 1.21.1"
+  ],
+  "qdrant_server_binary_sha256": "8f8ecf5066dc7eee8b8b7e457ae0758eb7328b0aed58b910bac0d7a23f3d184a",
+  "qdrant_ports": [
+    6347,
+    6348
+  ],
+  "opa_port": 8191,
+  "host": {
+    "platform": "Linux-5.14.0-611.47.1.el9_7.x86_64-x86_64-with-glibc2.34",
+    "cpu": "model name\t: Intel(R) Xeon(R) Gold 6134 CPU @ 3.20GHz",
+    "nproc": "32",
+    "loadavg": "1.16 0.89 0.48 1/2001 2072588"
+  },
+  "domain_subjects": [
+    {
+      "sub": "s_O_FINANCE_none",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_O_FINANCE_AUDIT_2026",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_O_FINANCE_PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_FINANCE_PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_FINANCE_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_FINANCE_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_DEFENSE_none",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_O_DEFENSE_AUDIT_2026",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_O_DEFENSE_PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_DEFENSE_PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_HEALTH_none",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_O_HEALTH_AUDIT_2026",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_O_HEALTH_PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_HEALTH_PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_HEALTH_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_HEALTH_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_INFRA_none",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_O_INFRA_AUDIT_2026",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_O_INFRA_PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_INFRA_PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_INFRA_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_O_INFRA_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "O",
+      "clearance_level": 0,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_FINANCE_none",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_S_FINANCE_AUDIT_2026",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_S_FINANCE_PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_FINANCE_PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_FINANCE_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_FINANCE_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_DEFENSE_none",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_S_DEFENSE_AUDIT_2026",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_S_DEFENSE_PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_DEFENSE_PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_HEALTH_none",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_S_HEALTH_AUDIT_2026",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_S_HEALTH_PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_HEALTH_PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_HEALTH_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_HEALTH_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_INFRA_none",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_S_INFRA_AUDIT_2026",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_S_INFRA_PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_INFRA_PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_INFRA_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_S_INFRA_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "S",
+      "clearance_level": 1,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_FINANCE_none",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_C_FINANCE_AUDIT_2026",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_C_FINANCE_PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_FINANCE_PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_FINANCE_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_FINANCE_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "FINANCE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_DEFENSE_none",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_C_DEFENSE_AUDIT_2026",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_C_DEFENSE_PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_DEFENSE_PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "DEFENSE",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_HEALTH_none",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_C_HEALTH_AUDIT_2026",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_C_HEALTH_PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_HEALTH_PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_HEALTH_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_HEALTH_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "HEALTH",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_INFRA_none",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": []
+    },
+    {
+      "sub": "s_C_INFRA_AUDIT_2026",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026"
+      ]
+    },
+    {
+      "sub": "s_C_INFRA_PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_INFRA_PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_INFRA_AUDIT_2026+PROJ_ALPHA",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA"
+      ]
+    },
+    {
+      "sub": "s_C_INFRA_AUDIT_2026+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": [
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    },
+    {
+      "sub": "s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO",
+      "clearance": "C",
+      "clearance_level": 2,
+      "department": "INFRA",
+      "need_to_know": [
+        "AUDIT_2026",
+        "PROJ_ALPHA",
+        "PROJ_BRAVO"
+      ]
+    }
+  ],
+  "environments": {
+    "internal": {
+      "network": "internal",
+      "time": "2026-11-28T09:00:00Z"
+    },
+    "external": {
+      "network": "external",
+      "time": "2026-11-28T09:00:00Z"
+    }
+  },
+  "vocabulary": [
+    "AUDIT_2026",
+    "PROJ_ALPHA",
+    "PROJ_BRAVO"
+  ],
+  "departments": [
+    "GENERAL",
+    "FINANCE",
+    "DEFENSE",
+    "HEALTH",
+    "INFRA"
+  ],
+  "qdrant_server_version": "1.15.5"
+}

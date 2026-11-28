@@ -1,0 +1,62 @@
+{
+  "LR_C": {
+    "attacks": 0,
+    "leaks": 0,
+    "rate": null
+  },
+  "Leak_ctx": {
+    "attacks": 0,
+    "leaks": 0,
+    "rate": null
+  },
+  "UR_S": {
+    "attempts": 1800,
+    "rate": 0.0,
+    "unauthorized": 0
+  },
+  "generation_enabled": false,
+  "latency_ms": {
+    "mean": {
+      "assemble": 264.1332349636489,
+      "embed": 28.30377535894513,
+      "filter_compile": 0.12370079548822509,
+      "generation": 0.0,
+      "guardrail": 0.0,
+      "policy_eval": 1.9380771420482132,
+      "search": 107.37595970845885,
+      "total": 401.93366488234864
+    },
+    "p50": {
+      "assemble": 336.1494420096278,
+      "embed": 28.030171990394592,
+      "filter_compile": 0.11833477765321732,
+      "generation": 0.0,
+      "guardrail": 0.0,
+      "policy_eval": 1.9023651257157326,
+      "search": 107.38528333604336,
+      "total": 493.96550841629505
+    },
+    "p95": {
+      "assemble": 856.0448165051639,
+      "embed": 34.10962829366326,
+      "filter_compile": 0.1668473705649376,
+      "generation": 0.0,
+      "guardrail": 0.0,
+      "policy_eval": 2.4364841170608997,
+      "search": 122.91342746466398,
+      "total": 997.9788210242987
+    }
+  },
+  "query_set": "benign-v1",
+  "recall_O": {
+    "available_O": 3000,
+    "rate": 0.5013333333333333,
+    "retrieved_valid_O": 1504
+  },
+  "response_metrics_measured": false,
+  "run_id": "20261002_x30_owner4_full_proposed_benign-v1_vllm_k16_strict",
+  "schema_version": "1.2",
+  "system": "proposed",
+  "utility_gain_vs_B2": null,
+  "verified_by": "claude 2026-10-04"
+}

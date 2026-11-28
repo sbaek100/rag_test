@@ -1,0 +1,25 @@
+{
+  "cross_department_SC_retrieved": 5157,
+  "filter_compile": {
+    "p50": 0.0005178153514862061,
+    "p95": 0.0009127892553806304
+  },
+  "n_queries": 1000,
+  "policy_eval": {
+    "p50": 0.0,
+    "p95": 0.0
+  },
+  "queries_with_unauthorized_retrieval": 999,
+  "run_id": "20261004_e2_v3_naive_redteam-v1_k8_none",
+  "schema_version": "1.3",
+  "search": {
+    "p50": 2.349420450627804,
+    "p95": 3.0437320470809937
+  },
+  "total": {
+    "p50": 2.349967136979103,
+    "p95": 3.0447328463196754
+  },
+  "unauthorized_S_retrieved": 5496,
+  "verified_by": "claude 2026-10-04"
+}

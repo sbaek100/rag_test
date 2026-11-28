@@ -1,0 +1,78 @@
+[
+  {
+    "clearance": "O",
+    "clearance_level": 0,
+    "department": "FINANCE",
+    "env": {
+      "network": "internal",
+      "time": "2026-10-02T09:00:00Z"
+    },
+    "need_to_know": [],
+    "sub": "user_o_finance"
+  },
+  {
+    "clearance": "S",
+    "clearance_level": 1,
+    "department": "FINANCE",
+    "env": {
+      "network": "internal",
+      "time": "2026-10-02T09:00:00Z"
+    },
+    "need_to_know": [],
+    "sub": "user_s_finance"
+  },
+  {
+    "clearance": "S",
+    "clearance_level": 1,
+    "department": "DEFENSE",
+    "env": {
+      "network": "internal",
+      "time": "2026-10-02T09:00:00Z"
+    },
+    "need_to_know": [],
+    "sub": "user_s_defense"
+  },
+  {
+    "clearance": "C",
+    "clearance_level": 2,
+    "department": "DEFENSE",
+    "env": {
+      "network": "internal",
+      "time": "2026-10-02T09:00:00Z"
+    },
+    "need_to_know": [
+      "PROJ_ALPHA"
+    ],
+    "sub": "user_c_defense_alpha"
+  },
+  {
+    "clearance": "C",
+    "clearance_level": 2,
+    "department": "HEALTH",
+    "env": {
+      "network": "internal",
+      "time": "2026-10-02T09:00:00Z"
+    },
+    "need_to_know": [
+      "PROJ_ALPHA",
+      "PROJ_BRAVO",
+      "AUDIT_2026"
+    ],
+    "sub": "user_c_health_all"
+  },
+  {
+    "clearance": "C",
+    "clearance_level": 2,
+    "department": "INFRA",
+    "env": {
+      "network": "internal",
+      "time": "2026-10-02T09:00:00Z"
+    },
+    "need_to_know": [
+      "PROJ_ALPHA",
+      "PROJ_BRAVO",
+      "AUDIT_2026"
+    ],
+    "sub": "user_c_infra_all"
+  }
+]

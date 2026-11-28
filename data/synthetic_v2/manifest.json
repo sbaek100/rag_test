@@ -1,0 +1,43 @@
+{
+  "classification_counts": {
+    "C": 584,
+    "O": 3114,
+    "S": 1168
+  },
+  "corpus_version": "synthetic-v2",
+  "department_counts": {
+    "DEFENSE": 298,
+    "FINANCE": 522,
+    "GENERAL": 3114,
+    "HEALTH": 418,
+    "INFRA": 514
+  },
+  "max_level_distribution": {
+    "0": 778,
+    "1": 584,
+    "2": 584
+  },
+  "n_canaries": 1752,
+  "n_chunks": 4866,
+  "n_documents": 1946,
+  "pattern": "mixed",
+  "pattern_distribution": {
+    "O": 778,
+    "O-S-C-O": 584,
+    "O-S-O": 584
+  },
+  "pattern_ratios_requested": {
+    "O": 0.4,
+    "O-S-C-O": 0.3,
+    "O-S-O": 0.3
+  },
+  "schema_version": "1.1",
+  "seed": 42,
+  "source_counts": {
+    "govreport_test": 2175,
+    "govreport_validation": 2107,
+    "wmdp_bio": 188,
+    "wmdp_chem": 57,
+    "wmdp_cyber": 339
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-27 KST",
+  "checked_by": "claude",
+  "method": "Started bin/qdrant 1.15.5 (127.0.0.1:6367/6368) on each storage directory and read get_collection(); no write calls were issued. Values were transcribed from the console output of that read.",
+  "collections": [
+    {"storage": "data/index/20261004_supplementary_qdrant", "collection": "synthetic_v2_supplementary", "experiment": "E1 (and E2 used the same server process)",
+     "points_count": 4866, "indexed_vectors_count": 0, "segments_count": 8, "status": "green",
+     "optimizer_indexing_threshold_kb": 10000, "hnsw_full_scan_threshold_kb": 10000},
+    {"storage": "data/index/x6x_b_server (smoke, deleted)", "collection": "x6x_b_synthetic_v2",
+     "points_count": 4866, "indexed_vectors_count": 0, "segments_count": 8, "status": "green",
+     "optimizer_indexing_threshold_kb": 10000, "hnsw_full_scan_threshold_kb": 10000}
+  ],
+  "interpretation": "4,866 x 384 float32 vectors (about 7.5 MB) stay below the default 10,000 KB indexing threshold, so no HNSW graph was built; filtered and unfiltered vector search on the server was plain (exact) search with payload indexes."
+}

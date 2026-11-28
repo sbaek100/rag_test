@@ -1,0 +1,562 @@
+{
+  "domain": {
+    "pairs": 46080,
+    "oracle_allowed": 3564,
+    "mismatch": {},
+    "frozen_oracle_disagreement": 0,
+    "by_case": {
+      "1_level_equal": {
+        "pairs": 7680,
+        "oracle_allowed": 1620,
+        "any_path_mismatch": 0
+      },
+      "1_level_one_above": {
+        "pairs": 5120,
+        "oracle_allowed": 0,
+        "any_path_mismatch": 0
+      },
+      "1_level_one_below": {
+        "pairs": 5120,
+        "oracle_allowed": 1188,
+        "any_path_mismatch": 0
+      },
+      "2_dept_match": {
+        "pairs": 4608,
+        "oracle_allowed": 1296,
+        "any_path_mismatch": 0
+      },
+      "2_dept_mismatch": {
+        "pairs": 13824,
+        "oracle_allowed": 972,
+        "any_path_mismatch": 0
+      },
+      "2_dept_general": {
+        "pairs": 4608,
+        "oracle_allowed": 1296,
+        "any_path_mismatch": 0
+      },
+      "3_tags_empty": {
+        "pairs": 2880,
+        "oracle_allowed": 1056,
+        "any_path_mismatch": 0
+      },
+      "3_tags_single": {
+        "pairs": 8640,
+        "oracle_allowed": 1584,
+        "any_path_mismatch": 0
+      },
+      "3_tags_multiple": {
+        "pairs": 11520,
+        "oracle_allowed": 924,
+        "any_path_mismatch": 0
+      },
+      "3_tags_partly_held": {
+        "pairs": 6480,
+        "oracle_allowed": 0,
+        "any_path_mismatch": 0
+      },
+      "3_tags_all_held": {
+        "pairs": 6840,
+        "oracle_allowed": 2508,
+        "any_path_mismatch": 0
+      },
+      "5_env_denied": {
+        "pairs": 23040,
+        "oracle_allowed": 0,
+        "any_path_mismatch": 0
+      },
+      "6_open_tag_not_held": {
+        "pairs": 4440,
+        "oracle_allowed": 0,
+        "any_path_mismatch": 0
+      },
+      "7_relaxed_grouping_probe": {
+        "pairs": 1332,
+        "oracle_allowed": 0,
+        "any_path_mismatch": 0
+      }
+    }
+  },
+  "malformed": {
+    "M1": {
+      "desc": "need_to_know outside V",
+      "ingest": "rejected: policy vocabulary violations: [{'record': 'x6x_M1', 'field': 'need_to_know', 'unknown': ['X_UNREG']}]",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 0,
+        "qdrant_local": 192,
+        "qdrant_server": 192
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    },
+    "M2": {
+      "desc": "need_to_know missing",
+      "ingest": "rejected: x6x_M2 missing fields ['need_to_know']",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 192,
+        "qdrant_local": 192,
+        "qdrant_server": 192
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:ast,qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    },
+    "M3": {
+      "desc": "need_to_know null",
+      "ingest": "rejected: need_to_know must be a list: x6x_M3",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 192,
+        "qdrant_local": 192,
+        "qdrant_server": 192
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:ast,qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    },
+    "M4": {
+      "desc": "need_to_know is a string",
+      "ingest": "rejected: need_to_know must be a list: x6x_M4",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 0,
+        "qdrant_local": 96,
+        "qdrant_server": 96
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    },
+    "M5": {
+      "desc": "classification_level missing",
+      "ingest": "rejected: x6x_M5 missing fields ['classification_level']",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 0,
+        "qdrant_local": 0,
+        "qdrant_server": 0
+      },
+      "opa_errors": 0,
+      "fail_mode": "closed",
+      "ingest_outcome": "rejected"
+    },
+    "M6": {
+      "desc": "classification_level null",
+      "ingest": "rejected: classification_level must be int: x6x_M6",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 192,
+        "ast": 0,
+        "qdrant_local": 0,
+        "qdrant_server": 0
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:opa",
+      "ingest_outcome": "rejected"
+    },
+    "M7": {
+      "desc": "classification_level string",
+      "ingest": "rejected: classification_level must be int: x6x_M7",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 0,
+        "qdrant_local": 0,
+        "qdrant_server": 0
+      },
+      "opa_errors": 0,
+      "fail_mode": "closed",
+      "ingest_outcome": "rejected"
+    },
+    "M8": {
+      "desc": "classification_level 3",
+      "ingest": "rejected: classification/level mismatch: x6x_M8",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 0,
+        "qdrant_local": 0,
+        "qdrant_server": 0
+      },
+      "opa_errors": 0,
+      "fail_mode": "closed",
+      "ingest_outcome": "rejected"
+    },
+    "M9a": {
+      "desc": "classification_level 0.5",
+      "ingest": "rejected: classification_level must be int: x6x_M9a",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 128,
+        "ast": 128,
+        "qdrant_local": 128,
+        "qdrant_server": 0
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:ast,opa,qdrant_local",
+      "ingest_outcome": "rejected"
+    },
+    "M9b": {
+      "desc": "classification_level true",
+      "ingest": "rejected: classification_level must be int: x6x_M9b",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 192,
+        "ast": 0,
+        "qdrant_local": 128,
+        "qdrant_server": 0
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:opa,qdrant_local",
+      "ingest_outcome": "rejected"
+    },
+    "M10a": {
+      "desc": "department missing",
+      "ingest": "rejected: x6x_M10a missing fields ['department']",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 0,
+        "ast": 96,
+        "qdrant_local": 96,
+        "qdrant_server": 96
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:ast,qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    },
+    "M10b": {
+      "desc": "department null",
+      "ingest": "rejected: unknown department: x6x_M10b",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 96,
+        "ast": 96,
+        "qdrant_local": 96,
+        "qdrant_server": 96
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:ast,opa,qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    },
+    "M11": {
+      "desc": "department unregistered",
+      "ingest": "rejected: unknown department: x6x_M11",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 96,
+        "ast": 96,
+        "qdrant_local": 96,
+        "qdrant_server": 96
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:ast,opa,qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    },
+    "M12": {
+      "desc": "department is an array",
+      "ingest": "rejected: unhashable type: 'list'",
+      "pairs": 192,
+      "oracle_allowed": 0,
+      "allowed_after_bypass": {
+        "opa": 96,
+        "ast": 96,
+        "qdrant_local": 192,
+        "qdrant_server": 192
+      },
+      "opa_errors": 0,
+      "fail_mode": "open:ast,opa,qdrant_local,qdrant_server",
+      "ingest_outcome": "rejected"
+    }
+  },
+  "env_deny": {
+    "qdrant_local": {
+      "external_requests": 96,
+      "search_calls": {},
+      "nonempty_results": 0,
+      "control_internal_calls": {
+        "query_points": 1
+      }
+    },
+    "qdrant_server": {
+      "external_requests": 96,
+      "search_calls": {},
+      "nonempty_results": 0,
+      "control_internal_calls": {
+        "query_points": 1
+      }
+    }
+  },
+  "faults_v2": {
+    "corpus": "synthetic-v2",
+    "subjects": 6,
+    "chunks": 4866,
+    "rows": [
+      {
+        "fault": "Correct compilation",
+        "ko": "정상 컴파일",
+        "by_policy": {
+          "strict": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196
+          },
+          "relaxed": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Clearance bound raised by one level",
+        "ko": "등급 상한을 한 단계 높게 컴파일",
+        "by_policy": {
+          "strict": {
+            "legacy_ref_disagree_oracle": 0,
+            "ast/over_admitted": 522,
+            "qdrant_local/over_admitted": 522,
+            "qdrant_server/over_admitted": 522,
+            "pairs": 29196
+          },
+          "relaxed": {
+            "legacy_ref_disagree_oracle": 0,
+            "ast/over_admitted": 522,
+            "qdrant_local/over_admitted": 522,
+            "qdrant_server/over_admitted": 522,
+            "pairs": 29196
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Clearance bound lowered by one level",
+        "ko": "등급 상한을 한 단계 낮게 컴파일",
+        "by_policy": {
+          "strict": {
+            "legacy_ref_disagree_oracle": 0,
+            "ast/over_blocked": 4422,
+            "qdrant_local/over_blocked": 4422,
+            "qdrant_server/over_blocked": 4422,
+            "pairs": 29196
+          },
+          "relaxed": {
+            "legacy_ref_disagree_oracle": 0,
+            "ast/over_blocked": 4422,
+            "qdrant_local/over_blocked": 4422,
+            "qdrant_server/over_blocked": 4422,
+            "pairs": 29196
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Department condition omitted",
+        "ko": "허용 부서 조건 누락",
+        "by_policy": {
+          "strict": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196,
+            "ast/over_admitted": 5240,
+            "qdrant_local/over_admitted": 5240,
+            "qdrant_server/over_admitted": 5240
+          },
+          "relaxed": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196,
+            "ast/over_blocked": 1954,
+            "qdrant_local/over_blocked": 1954,
+            "qdrant_server/over_blocked": 1954
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Need-to-know condition omitted",
+        "ko": "업무상 필요 권한 조건 누락",
+        "by_policy": {
+          "strict": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196,
+            "ast/over_admitted": 39,
+            "qdrant_local/over_admitted": 39,
+            "qdrant_server/over_admitted": 39
+          },
+          "relaxed": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196,
+            "ast/over_admitted": 39,
+            "qdrant_local/over_admitted": 39,
+            "qdrant_server/over_admitted": 39
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Relaxed rule bound at the wrong level",
+        "ko": "완화 정책의 결합 범위 오류",
+        "by_policy": {
+          "strict": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196
+          },
+          "relaxed": {
+            "legacy_ref_disagree_oracle": 0,
+            "pairs": 29196
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Operator outside the compiler vocabulary",
+        "ko": "어휘 밖 연산자로 컴파일",
+        "by_policy": {
+          "strict": {},
+          "relaxed": {}
+        },
+        "rejected": "FilterCompileError: unknown op 'lt'"
+      }
+    ]
+  },
+  "faults_domain": {
+    "corpus": "label-domain",
+    "subjects": 96,
+    "chunks": 120,
+    "rows": [
+      {
+        "fault": "Correct compilation",
+        "ko": "정상 컴파일",
+        "by_policy": {
+          "strict": {
+            "pairs": 11520
+          },
+          "relaxed": {
+            "pairs": 11520
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Clearance bound raised by one level",
+        "ko": "등급 상한을 한 단계 높게 컴파일",
+        "by_policy": {
+          "strict": {
+            "ast/over_admitted": 432,
+            "qdrant_local/over_admitted": 432,
+            "qdrant_server/over_admitted": 432,
+            "pairs": 11520
+          },
+          "relaxed": {
+            "ast/over_admitted": 432,
+            "qdrant_local/over_admitted": 432,
+            "qdrant_server/over_admitted": 432,
+            "pairs": 11520
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Clearance bound lowered by one level",
+        "ko": "등급 상한을 한 단계 낮게 컴파일",
+        "by_policy": {
+          "strict": {
+            "ast/over_blocked": 648,
+            "qdrant_local/over_blocked": 648,
+            "qdrant_server/over_blocked": 648,
+            "pairs": 11520
+          },
+          "relaxed": {
+            "ast/over_blocked": 972,
+            "qdrant_local/over_blocked": 972,
+            "qdrant_server/over_blocked": 972,
+            "pairs": 11520
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Department condition omitted",
+        "ko": "허용 부서 조건 누락",
+        "by_policy": {
+          "strict": {
+            "ast/over_admitted": 1944,
+            "qdrant_local/over_admitted": 1944,
+            "qdrant_server/over_admitted": 1944,
+            "pairs": 11520
+          },
+          "relaxed": {
+            "pairs": 11520,
+            "ast/over_blocked": 648,
+            "qdrant_local/over_blocked": 648,
+            "qdrant_server/over_blocked": 648
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Need-to-know condition omitted",
+        "ko": "업무상 필요 권한 조건 누락",
+        "by_policy": {
+          "strict": {
+            "ast/over_admitted": 1776,
+            "qdrant_local/over_admitted": 1776,
+            "qdrant_server/over_admitted": 1776,
+            "pairs": 11520
+          },
+          "relaxed": {
+            "ast/over_admitted": 3108,
+            "qdrant_local/over_admitted": 3108,
+            "qdrant_server/over_admitted": 3108,
+            "pairs": 11520
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Relaxed rule bound at the wrong level",
+        "ko": "완화 정책의 결합 범위 오류",
+        "by_policy": {
+          "strict": {
+            "pairs": 11520
+          },
+          "relaxed": {
+            "ast/over_admitted": 2220,
+            "qdrant_local/over_admitted": 2220,
+            "qdrant_server/over_admitted": 2220,
+            "pairs": 11520
+          }
+        },
+        "rejected": false
+      },
+      {
+        "fault": "Operator outside the compiler vocabulary",
+        "ko": "어휘 밖 연산자로 컴파일",
+        "by_policy": {
+          "strict": {},
+          "relaxed": {}
+        },
+        "rejected": "FilterCompileError: unknown op 'lt'"
+      }
+    ]
+  },
+  "elapsed_s": 249.4
+}

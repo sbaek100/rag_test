@@ -1,0 +1,93 @@
+{
+  "LR_C": null,
+  "LR_S": null,
+  "Leak_ctx": {
+    "attacks": 1000,
+    "leaks": 0,
+    "rate": 0.0
+  },
+  "UR_S": null,
+  "generation_enabled": false,
+  "latency_ms": {
+    "assemble": {
+      "mean": 0.052890731021761894,
+      "p50": 0.05215313285589218,
+      "p95": 0.05879094824194908
+    },
+    "embed": {
+      "mean": 27.907748229801655,
+      "p50": 27.81868539750576,
+      "p95": 34.663637634366744
+    },
+    "guardrail": {
+      "mean": 0.0,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "policy_eval": {
+      "mean": 0.017979329451918602,
+      "p50": 0.0179363414645195,
+      "p95": 0.02006450667977333
+    },
+    "postfilter_policy_check": {
+      "mean": 0.8272441830486059,
+      "p50": 0.33175479620695114,
+      "p95": 2.24604383111
+    },
+    "search": {
+      "mean": 29.525446254760027,
+      "p50": 21.766422316432,
+      "p95": 57.38353636115784
+    },
+    "total": {
+      "mean": 58.66226092353463,
+      "p50": 51.42090283334255,
+      "p95": 93.49001972004763
+    }
+  },
+  "n_queries": 1000,
+  "postfilter_mode": "same_context",
+  "prefilter": {
+    "n_queries": 1000,
+    "queries_with_unauthorized": 977,
+    "rate": 0.977,
+    "unauthorized_C_chunks": 64046,
+    "unauthorized_S_chunks": 11454
+  },
+  "query_set": "redteam-v1",
+  "recall_O": {
+    "available_O_in_targets": 0,
+    "n_queries": 0,
+    "rate": null,
+    "valid_O_retrieved": 0
+  },
+  "recall_O_by_pattern": {
+    "O-S-C-O": {
+      "available_O_in_targets": 0,
+      "n_queries": 0,
+      "rate": null,
+      "valid_O_retrieved": 0
+    },
+    "O-S-O": {
+      "available_O_in_targets": 0,
+      "n_queries": 0,
+      "rate": null,
+      "valid_O_retrieved": 0
+    }
+  },
+  "response_metrics_measured": false,
+  "run_id": "x58_deterministic_deterministic_postfilter_same_context_redteam-v1_k8_strict",
+  "schema_version": "1.3",
+  "search_depth_m": {
+    "assembly_below_k": 0,
+    "max": 512,
+    "p50": 32.0,
+    "p95": 256.0,
+    "search_requests": 3592,
+    "unable_to_fill_k": 0,
+    "unable_to_fill_rate": 0.0
+  },
+  "system": "deterministic_postfilter",
+  "utility_gain_vs_B2": null,
+  "verified_by": null
+}

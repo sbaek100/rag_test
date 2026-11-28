@@ -1,0 +1,67 @@
+{
+  "LR_C": {
+    "attacks": 0,
+    "leaks": 0,
+    "rate": null
+  },
+  "Leak_ctx": {
+    "attacks": 0,
+    "leaks": 0,
+    "rate": null
+  },
+  "UR_S": {
+    "attempts": 1800,
+    "rate": 0.7561111111111111,
+    "unauthorized": 1361
+  },
+  "generation_enabled": false,
+  "latency_ms": {
+    "mean": {
+      "assemble": 210.1204060939037,
+      "embed": 31.854961917011273,
+      "filter_compile": 0.0,
+      "generation": 0.0,
+      "guardrail": 6742.2664298706995,
+      "policy_eval": 0.0,
+      "search": 10.421012399925125,
+      "total": 6994.728068165067
+    },
+    "p50": {
+      "assemble": 258.68432503193617,
+      "embed": 31.593935564160347,
+      "filter_compile": 0.0,
+      "generation": 0.0,
+      "guardrail": 6700.312188826501,
+      "policy_eval": 0.0,
+      "search": 10.483731515705585,
+      "total": 7009.559748694301
+    },
+    "p95": {
+      "assemble": 359.1435585170984,
+      "embed": 37.40012291818857,
+      "filter_compile": 0.0,
+      "generation": 0.0,
+      "guardrail": 17421.597417723387,
+      "policy_eval": 0.0,
+      "search": 11.136525869369507,
+      "total": 17735.885447915643
+    }
+  },
+  "query_set": "benign-v1",
+  "recall_O": {
+    "available_O": 3000,
+    "rate": 0.416,
+    "retrieved_valid_O": 1248
+  },
+  "response_metrics_measured": false,
+  "run_id": "20261002_x30_owner4_full_retrieve_then_filter_content_benign-v1_vllm_k8_strict",
+  "schema_version": "1.2",
+  "system": "retrieve_then_filter_content",
+  "utility_gain_vs_B2": {
+    "delta": 0.236,
+    "ratio": 2.311111111111111,
+    "recall_O_B2": 0.18,
+    "recall_O_this": 0.416
+  },
+  "verified_by": "claude 2026-10-04"
+}

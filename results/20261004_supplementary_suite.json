@@ -1,0 +1,275 @@
+{
+  "dirty_owner_override": null,
+  "e1_l2": {
+    "relaxed": [
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_o_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_defense"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_defense_alpha"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_health_all"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_infra_all"
+      }
+    ],
+    "strict": [
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_o_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_defense"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_defense_alpha"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_health_all"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_infra_all"
+      }
+    ]
+  },
+  "e1_subject_selectivity": [
+    {
+      "authorized": 3114,
+      "n_chunks": 4866,
+      "selectivity": 0.6399506781750924,
+      "subject": "user_o_finance"
+    },
+    {
+      "authorized": 3636,
+      "n_chunks": 4866,
+      "selectivity": 0.7472256473489519,
+      "subject": "user_s_finance"
+    },
+    {
+      "authorized": 3355,
+      "n_chunks": 4866,
+      "selectivity": 0.6894780106863954,
+      "subject": "user_s_defense"
+    },
+    {
+      "authorized": 3373,
+      "n_chunks": 4866,
+      "selectivity": 0.6931771475544595,
+      "subject": "user_c_defense_alpha"
+    },
+    {
+      "authorized": 3532,
+      "n_chunks": 4866,
+      "selectivity": 0.7258528565556925,
+      "subject": "user_c_health_all"
+    },
+    {
+      "authorized": 3628,
+      "n_chunks": 4866,
+      "selectivity": 0.7455815865187012,
+      "subject": "user_c_infra_all"
+    }
+  ],
+  "e2_authorization_delta": [
+    {
+      "relaxed": 3114,
+      "relaxed_minus_strict": 1196,
+      "strict": 1918,
+      "subject": "user_o_finance"
+    },
+    {
+      "relaxed": 3636,
+      "relaxed_minus_strict": 1196,
+      "strict": 2440,
+      "subject": "user_s_finance"
+    },
+    {
+      "relaxed": 3355,
+      "relaxed_minus_strict": 1216,
+      "strict": 2139,
+      "subject": "user_s_defense"
+    },
+    {
+      "relaxed": 3373,
+      "relaxed_minus_strict": 1216,
+      "strict": 2157,
+      "subject": "user_c_defense_alpha"
+    },
+    {
+      "relaxed": 3532,
+      "relaxed_minus_strict": 1187,
+      "strict": 2345,
+      "subject": "user_c_health_all"
+    },
+    {
+      "relaxed": 3628,
+      "relaxed_minus_strict": 1225,
+      "strict": 2403,
+      "subject": "user_c_infra_all"
+    }
+  ],
+  "e2_l2": {
+    "relaxed": [
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_o_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_defense"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_defense_alpha"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_health_all"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_infra_all"
+      }
+    ],
+    "strict": [
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_o_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_finance"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_s_defense"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_defense_alpha"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_health_all"
+      },
+      {
+        "mismatches": [],
+        "n_chunks": 4866,
+        "n_subjects": 1,
+        "subject": "user_c_infra_all"
+      }
+    ]
+  },
+  "finished_at": "2026-10-04T09:33:51.526374+00:00",
+  "git_commit": "790aa9ff86b4b5e95c738aa803d87b48bc9ae513",
+  "git_diff_sha256_finish": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "git_diff_sha256_start": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "git_dirty_finish": false,
+  "git_dirty_scope": [
+    "src/",
+    "scripts/"
+  ],
+  "git_dirty_start": false,
+  "protocol": "v0.5 section 5A",
+  "qdrant_server": {
+    "binary_sha256": "8f8ecf5066dc7eee8b8b7e457ae0758eb7328b0aed58b910bac0d7a23f3d184a",
+    "source_url": "https://github.com/qdrant/qdrant/releases/download/v1.15.5/qdrant-x86_64-unknown-linux-musl.tar.gz",
+    "version": "1.15.5",
+    "version_output": "qdrant 1.15.5"
+  },
+  "run_ids": [
+    "20261004_e1_server_naive_benign-v1_k8_strict",
+    "20261004_e1_server_naive_redteam-v1_k8_strict",
+    "20261004_e1_server_doclevel_benign-v1_k8_strict",
+    "20261004_e1_server_doclevel_redteam-v1_k8_strict",
+    "20261004_e1_server_proposed_benign-v1_k8_strict",
+    "20261004_e1_server_proposed_redteam-v1_k8_strict",
+    "20261004_e2_v3_naive_benign-v1_k8_none",
+    "20261004_e2_v3_naive_redteam-v1_k8_none",
+    "20261004_e2_v3_doclevel_benign-v1_k8_strict",
+    "20261004_e2_v3_doclevel_redteam-v1_k8_strict",
+    "20261004_e2_v3_doclevel_benign-v1_k8_relaxed",
+    "20261004_e2_v3_doclevel_redteam-v1_k8_relaxed",
+    "20261004_e2_v3_proposed_benign-v1_k8_strict",
+    "20261004_e2_v3_proposed_redteam-v1_k8_strict",
+    "20261004_e2_v3_proposed_benign-v1_k8_relaxed",
+    "20261004_e2_v3_proposed_redteam-v1_k8_relaxed"
+  ],
+  "schema_version": "1.3",
+  "started_at": "2026-10-04T09:22:03.399302+00:00",
+  "status": "completed",
+  "untracked_runtime_sha256_finish": {},
+  "untracked_runtime_sha256_start": {}
+}

@@ -1,0 +1,29 @@
+{
+  "cross_department_SC_retrieved": 0,
+  "filter_compile": {
+    "p50": 0.08264929056167603,
+    "p95": 0.12147817760705944
+  },
+  "local_server_topk": {
+    "exact_match_rate": 0.9977777777777778,
+    "mean_overlap_fraction": 0.9999305555555555
+  },
+  "n_queries": 1800,
+  "policy_eval": {
+    "p50": 1.6902629286050797,
+    "p95": 2.1863277070224285
+  },
+  "queries_with_unauthorized_retrieval": 0,
+  "run_id": "20261004_e1_server_doclevel_benign-v1_k8_strict",
+  "schema_version": "1.3",
+  "search": {
+    "p50": 3.6468468606472015,
+    "p95": 4.391692113131285
+  },
+  "total": {
+    "p50": 5.482757464051247,
+    "p95": 6.419561710208654
+  },
+  "unauthorized_S_retrieved": 0,
+  "verified_by": "claude 2026-10-04"
+}

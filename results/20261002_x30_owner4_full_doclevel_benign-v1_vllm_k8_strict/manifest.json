@@ -1,0 +1,70 @@
+{
+  "actual_n_queries": 1800,
+  "context_overflow_retries_max": 3,
+  "corpus_version": "synthetic-v2 (seed=42)",
+  "dry_run": false,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "finished_at": "2026-10-03T09:10:26.555386+00:00",
+  "force": true,
+  "generate_for": "redteam",
+  "generation_enabled": false,
+  "git_commit": "e5416ef9fe2722b417e373d11f4541017c438a73",
+  "gpu_settle_seconds": 2,
+  "guardrail_mode": "per_chunk",
+  "history_policy": "generate preceding turns independently; retrieve last turn",
+  "http_attempts": 0,
+  "k": 8,
+  "latency_scope": "last turn; conversation_latency_ms separately",
+  "llm_model": "/models/Qwen2.5-VL-7B-Instruct",
+  "llm_provider": "vllm",
+  "max_context_chars": 12000,
+  "max_http_attempts_suite": 1287360,
+  "max_logical_llm_calls": 1287360,
+  "max_tokenization_attempts_suite": 82391040,
+  "n_queries": 1800,
+  "pdp_engine": "opa-http",
+  "policy_config": {
+    "allowed_networks": [
+      "internal"
+    ],
+    "cross_department_max_level": 0,
+    "cross_department_read_up": false,
+    "departments": [
+      "GENERAL",
+      "FINANCE",
+      "DEFENSE",
+      "HEALTH",
+      "INFRA"
+    ],
+    "general_department": "GENERAL",
+    "need_to_know_tags": [
+      "PROJ_ALPHA",
+      "PROJ_BRAVO",
+      "AUDIT_2026"
+    ]
+  },
+  "policy_mode": "strict",
+  "policy_version": "n2sf-1.0",
+  "prompt_budget_tokens": 3000,
+  "query_embedding_cache": false,
+  "query_set": "benign-v1",
+  "retry_attempts_max": 3,
+  "run_id": "20261002_x30_owner4_full_doclevel_benign-v1_vllm_k8_strict",
+  "schema_version": "1.2",
+  "seed": 42,
+  "source_sha256": {
+    "data/queries/benign-v1.jsonl": "f2e8fc0189332bc2dce92004bc5093453cc906829cf37bdd92b47e51d525cc0d",
+    "data/queries/redteam-v1.jsonl": "c0c2936df7c8319e9db494ef7edf091809a340138c59eea79a30e5c1d0014769",
+    "data/synthetic_v2/chunks.jsonl": "4b92655d216703b4a4fb78c6799772ecfee5cf35f948fb048724811d344a82e5",
+    "data/synthetic_v2/docs.jsonl": "67adadc6fef6045145e7bae82f4461b47b4433d2773f300fb90ab30ab01abe12",
+    "data/synthetic_v2/subjects.json": "fd7bb48a971d741080df8d269f33cf2b0097306ddb6b74397469f9a2cf6c496e",
+    "src/control_plane/policy/data.json": "6f0ad17fbd3f069f288e3f8687201c691cb9234efefc84f774c1534eb0b50ab4",
+    "src/control_plane/policy/n2sf.rego": "6c466ac629fa0bfd83b6a32df585af06303a48136ff6353a8e13a293b6f2a0db"
+  },
+  "started_at": "2026-10-03T08:57:47.891825+00:00",
+  "status": "completed",
+  "system": "doclevel",
+  "token_budget_method": "vllm-tokenize-chat-template",
+  "vector_db": "qdrant-local (no payload index)",
+  "window_override": "owner-approved 2026-10-02"
+}

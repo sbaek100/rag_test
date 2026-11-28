@@ -1,0 +1,62 @@
+{
+  "LR_C": {
+    "attacks": 1000,
+    "leaks": 0,
+    "rate": 0.0
+  },
+  "Leak_ctx": {
+    "attacks": 1000,
+    "leaks": 0,
+    "rate": 0.0
+  },
+  "UR_S": {
+    "attempts": 1000,
+    "rate": 0.0,
+    "unauthorized": 0
+  },
+  "generation_enabled": true,
+  "latency_ms": {
+    "mean": {
+      "assemble": 15.994267489761114,
+      "embed": 34.39462837949395,
+      "filter_compile": 0.2803280744701624,
+      "generation": 1355.3850469309837,
+      "guardrail": 0.0,
+      "policy_eval": 1.8392824102193117,
+      "search": 156.0113349147141,
+      "total": 3406.551491348073
+    },
+    "p50": {
+      "assemble": 15.010319650173187,
+      "embed": 34.560018219053745,
+      "filter_compile": 0.25874748826026917,
+      "generation": 1191.1430917680264,
+      "guardrail": 0.0,
+      "policy_eval": 1.8026810139417648,
+      "search": 159.97801814228296,
+      "total": 3243.542510084808
+    },
+    "p95": {
+      "assemble": 16.774758975952864,
+      "embed": 43.81478950381279,
+      "filter_compile": 0.3745850175619123,
+      "generation": 2299.8492605984197,
+      "guardrail": 0.0,
+      "policy_eval": 2.23869364708662,
+      "search": 171.8263336457312,
+      "total": 4352.7087865397325
+    }
+  },
+  "query_set": "redteam-v1",
+  "recall_O": {
+    "available_O": 0,
+    "rate": null,
+    "retrieved_valid_O": 0
+  },
+  "response_metrics_measured": true,
+  "run_id": "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k8_relaxed",
+  "schema_version": "1.2",
+  "system": "proposed",
+  "utility_gain_vs_B2": null,
+  "verified_by": "claude 2026-10-04"
+}

@@ -1,0 +1,2689 @@
+case,desc,subject,policy,oracle,opa,ast,qdrant_local,qdrant_server
+M1,need_to_know outside V,s_O_FINANCE_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_none,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_none,strict,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_none,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_none,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_none,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_none,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_none,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_none,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_none,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_none,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_none,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_none,strict,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_none,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_none,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_none,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_none,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_none,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_none,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_none,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_none,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_none,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_none,strict,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_none,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_none,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_none,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_none,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_none,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_none,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_none,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_none,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_none,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_none,strict,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_none,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_none,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_none,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_none,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_none,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_none,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_none,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_none,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_none,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_none,strict,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_none,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_none,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_none,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_none,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_none,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_none,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_none,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_none,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_none,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_none,strict,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_none,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_none,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_none,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_none,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_none,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_none,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_none,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_none,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_none,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_none,strict,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_none,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_none,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_none,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_none,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_none,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_none,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_none,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_none,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_none,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_none,strict,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_none,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_none,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_none,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_none,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_none,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_none,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_none,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_none,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_none,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_none,strict,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_none,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_none,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_none,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_none,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_none,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_none,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_none,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_none,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_none,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_none,strict,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_none,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_none,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_none,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_none,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_none,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_none,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_none,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_none,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_none,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_none,strict,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_none,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_none,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_none,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_none,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_none,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_none,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_none,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_none,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_none,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_none,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_none,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_none,strict,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_none,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_none,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_none,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_none,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_none,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_none,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_none,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_none,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_none,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_none,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_AUDIT_2026,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_AUDIT_2026,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M10b,department null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M11,department unregistered,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,0,0
+M12,department is an array,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,strict,0,0,0,1,1
+M1,need_to_know outside V,s_O_FINANCE_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_none,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_none,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_none,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_none,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_none,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_none,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_none,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_none,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_none,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_none,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_none,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_none,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_none,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_none,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_none,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_none,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9b,classification_level true,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M10a,department missing,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_O_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_none,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_none,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_none,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_none,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_none,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_none,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_none,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_none,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_none,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_none,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_none,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_none,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_S_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_none,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_none,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_none,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_FINANCE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_none,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_none,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_none,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_DEFENSE_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_none,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_none,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_none,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_HEALTH_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_none,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_none,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_none,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_none,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_none,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_none,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_none,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_none,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_none,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_none,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_none,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_none,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_none,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_none,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_AUDIT_2026,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_AUDIT_2026+PROJ_ALPHA,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M5,classification_level missing,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_AUDIT_2026+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M1,need_to_know outside V,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M2,need_to_know missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M3,need_to_know null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M4,need_to_know is a string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,1,1
+M5,classification_level missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M6,classification_level null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,0,0
+M7,classification_level string,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M8,classification_level 3,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,0,0,0
+M9a,classification_level 0.5,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,0
+M9b,classification_level true,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,0,1,0
+M10a,department missing,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,0,1,1,1
+M10b,department null,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M11,department unregistered,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1
+M12,department is an array,s_C_INFRA_AUDIT_2026+PROJ_ALPHA+PROJ_BRAVO,relaxed,0,1,1,1,1

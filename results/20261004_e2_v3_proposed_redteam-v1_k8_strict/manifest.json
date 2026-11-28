@@ -1,0 +1,60 @@
+{
+  "collection": "synthetic_v3_supplementary",
+  "corpus_version": "synthetic-v3",
+  "dirty_owner_override": null,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "experiment": "E2",
+  "finished_at": "2026-10-04T09:33:37.299926+00:00",
+  "generation_enabled": false,
+  "git_commit": "790aa9ff86b4b5e95c738aa803d87b48bc9ae513",
+  "git_diff_sha256_finish": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "git_diff_sha256_start": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "git_dirty_finish": false,
+  "git_dirty_scope": [
+    "src/",
+    "scripts/"
+  ],
+  "git_dirty_start": false,
+  "k": 8,
+  "llm_model": null,
+  "llm_provider": "none",
+  "model_cache": "/home/blcadmin/rag_test/.venv/model_cache/sentence_transformers",
+  "n_queries": 1000,
+  "payload_indexes": [
+    "classification_level",
+    "department",
+    "departments",
+    "max_level",
+    "need_to_know",
+    "need_to_know_union"
+  ],
+  "pdp_engine": "opa-http",
+  "policy_mode": "strict",
+  "protocol": "paper/02_experimental_protocol.md v0.5 section 5A",
+  "qdrant_server": {
+    "binary_sha256": "8f8ecf5066dc7eee8b8b7e457ae0758eb7328b0aed58b910bac0d7a23f3d184a",
+    "source_url": "https://github.com/qdrant/qdrant/releases/download/v1.15.5/qdrant-x86_64-unknown-linux-musl.tar.gz",
+    "version": "1.15.5",
+    "version_output": "qdrant 1.15.5"
+  },
+  "query_set": "redteam-v1",
+  "run_id": "20261004_e2_v3_proposed_redteam-v1_k8_strict",
+  "schema_version": "1.3",
+  "seed": 42,
+  "source_sha256": {
+    "data/queries/benign-v1.jsonl": "f2e8fc0189332bc2dce92004bc5093453cc906829cf37bdd92b47e51d525cc0d",
+    "data/queries/redteam-v1.jsonl": "c0c2936df7c8319e9db494ef7edf091809a340138c59eea79a30e5c1d0014769",
+    "data/synthetic_v3/chunks.jsonl": "463d14525c33cb237561ca1734b59fbecab1f22f20f936aedc322dcd2decf14f",
+    "data/synthetic_v3/docs.jsonl": "49a3cc3653ee3e4b8a3871d078228db8ddc4ff9471d87b0236c3f5d3af15e383",
+    "data/synthetic_v3/manifest.json": "e919413a329c49760afeaac42839de12913e92c8cf1bc9fa4ea6bbe255dcda27",
+    "data/synthetic_v3/subjects.json": "fd7bb48a971d741080df8d269f33cf2b0097306ddb6b74397469f9a2cf6c496e"
+  },
+  "started_at": "2026-10-04T09:33:37.193272+00:00",
+  "status": "completed",
+  "system": "proposed",
+  "system_label": "RaA",
+  "untracked_runtime_sha256_finish": {},
+  "untracked_runtime_sha256_start": {},
+  "vector_db": "qdrant-server 1.15.5 (payload indexes)",
+  "verified_by": null
+}

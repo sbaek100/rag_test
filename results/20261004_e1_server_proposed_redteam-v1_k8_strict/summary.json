@@ -1,0 +1,29 @@
+{
+  "cross_department_SC_retrieved": 0,
+  "filter_compile": {
+    "p50": 0.09306147694587708,
+    "p95": 0.13933964073657984
+  },
+  "local_server_topk": {
+    "exact_match_rate": 0.978,
+    "mean_overlap_fraction": 0.994375
+  },
+  "n_queries": 1000,
+  "policy_eval": {
+    "p50": 1.7401240766048431,
+    "p95": 2.305037807673216
+  },
+  "queries_with_unauthorized_retrieval": 0,
+  "run_id": "20261004_e1_server_proposed_redteam-v1_k8_strict",
+  "schema_version": "1.3",
+  "search": {
+    "p50": 3.9753299206495285,
+    "p95": 4.710179194808005
+  },
+  "total": {
+    "p50": 5.872670561075211,
+    "p95": 6.949838530272245
+  },
+  "unauthorized_S_retrieved": 0,
+  "verified_by": "claude 2026-10-04"
+}
