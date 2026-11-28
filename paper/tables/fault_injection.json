@@ -1,0 +1,152 @@
+[
+  {
+    "ko": "정상 컴파일",
+    "en": "Correct compilation",
+    "combinations": 12,
+    "rejected_by_validation": false,
+    "by_policy": {
+      "strict": {
+        "over_admitted": 0,
+        "over_blocked": 0
+      },
+      "relaxed": {
+        "over_admitted": 0,
+        "over_blocked": 0
+      }
+    },
+    "pairs_compared": 58392,
+    "over_admitted": 0,
+    "over_blocked": 0,
+    "detected": false
+  },
+  {
+    "ko": "등급 상한을 한 단계 높게 컴파일",
+    "en": "Clearance bound raised by one level",
+    "combinations": 12,
+    "rejected_by_validation": false,
+    "by_policy": {
+      "strict": {
+        "over_admitted": 522,
+        "over_blocked": 0
+      },
+      "relaxed": {
+        "over_admitted": 522,
+        "over_blocked": 0
+      }
+    },
+    "pairs_compared": 58392,
+    "over_admitted": 1044,
+    "over_blocked": 0,
+    "detected": true
+  },
+  {
+    "ko": "등급 상한을 한 단계 낮게 컴파일",
+    "en": "Clearance bound lowered by one level",
+    "combinations": 12,
+    "rejected_by_validation": false,
+    "by_policy": {
+      "strict": {
+        "over_admitted": 0,
+        "over_blocked": 4422
+      },
+      "relaxed": {
+        "over_admitted": 0,
+        "over_blocked": 4422
+      }
+    },
+    "pairs_compared": 58392,
+    "over_admitted": 0,
+    "over_blocked": 8844,
+    "detected": true
+  },
+  {
+    "ko": "허용 부서 조건 누락",
+    "en": "Department condition omitted",
+    "combinations": 12,
+    "rejected_by_validation": false,
+    "by_policy": {
+      "strict": {
+        "over_admitted": 5240,
+        "over_blocked": 0
+      },
+      "relaxed": {
+        "over_admitted": 0,
+        "over_blocked": 1954
+      }
+    },
+    "pairs_compared": 58392,
+    "over_admitted": 5240,
+    "over_blocked": 1954,
+    "detected": true
+  },
+  {
+    "ko": "업무상 필요 권한 조건 누락",
+    "en": "Need-to-know condition omitted",
+    "combinations": 12,
+    "rejected_by_validation": false,
+    "by_policy": {
+      "strict": {
+        "over_admitted": 39,
+        "over_blocked": 0
+      },
+      "relaxed": {
+        "over_admitted": 39,
+        "over_blocked": 0
+      }
+    },
+    "pairs_compared": 58392,
+    "over_admitted": 78,
+    "over_blocked": 0,
+    "detected": true
+  },
+  {
+    "ko": "완화 정책의 결합 범위 오류",
+    "en": "Relaxed rule bound at the wrong level",
+    "combinations": 12,
+    "rejected_by_validation": false,
+    "by_policy": {
+      "strict": {
+        "over_admitted": 0,
+        "over_blocked": 0
+      },
+      "relaxed": {
+        "over_admitted": 0,
+        "over_blocked": 0
+      }
+    },
+    "pairs_compared": 58392,
+    "over_admitted": 0,
+    "over_blocked": 0,
+    "detected": false
+  },
+  {
+    "ko": "어휘 밖 연산자로 컴파일",
+    "en": "Operator outside the compiler vocabulary",
+    "combinations": 12,
+    "rejected_by_validation": true,
+    "by_policy": {
+      "strict": {
+        "over_admitted": 0,
+        "over_blocked": 0
+      },
+      "relaxed": {
+        "over_admitted": 0,
+        "over_blocked": 0
+      }
+    },
+    "pairs_compared": 0,
+    "over_admitted": 0,
+    "over_blocked": 0,
+    "detected": true
+  },
+  {
+    "ko": "완화 정책의 결합 범위 오류 (구별 청크 추가)",
+    "en": "Relaxed rule bound at the wrong level, with a distinguishing chunk",
+    "combinations": 12,
+    "rejected_by_validation": false,
+    "pairs_compared": 12,
+    "over_admitted": 4,
+    "over_blocked": 0,
+    "detected": true
+  }
+]

@@ -319,6 +319,7 @@ def run_faults(opa_srv, opa, clients, payloads, subjects, collection, label, env
     rows = []
     for ko, en, fn in [("정상 컴파일", "Correct compilation", correct)] + FAULTS:
         rec = {"fault": en, "ko": ko, "by_policy": {}, "rejected": False}
+        t_fault = time.time()
         for mode in oracle.POLICIES:
             opa_srv.configure(policy_config(mode))
             paths = Paths(opa, clients, mode)
@@ -342,6 +343,7 @@ def run_faults(opa_srv, opa, clients, payloads, subjects, collection, label, env
                             cnt[k + "/over_blocked"] += 1
                 cnt["pairs"] += len(payloads)
             rec["by_policy"][mode] = dict(cnt)
+        rec["seconds"] = round(time.time() - t_fault, 2)
         rows.append(rec)
     return {"corpus": label, "subjects": len(subjects), "chunks": len(payloads), "rows": rows}
 
@@ -388,22 +390,35 @@ def main():
                    "qdrant_server": QdrantClient(url=qsrv.url, prefer_grpc=False, timeout=60)}
         server_version = clients["qdrant_server"].info().version if hasattr(clients["qdrant_server"], "info") else "unknown"
         summary = {}
+        stage, t_stage = {"startup": round(time.time() - t0, 1)}, time.time()
+
+        def mark(name):
+            nonlocal t_stage
+            stage[name] = round(time.time() - t_stage, 1)
+            t_stage = time.time()
         _, summary["domain"] = run_domain(opa_srv, opa, clients, out)
+        mark("domain")
         print("domain", json.dumps(summary["domain"]["mismatch"]), flush=True)
         summary["malformed"] = run_malformed(opa_srv, opa, clients, out)
+        mark("malformed")
         print("malformed done", flush=True)
         summary["env_deny"] = run_env_deny(opa_srv, opa, clients)
+        mark("env_deny")
         print("env_deny", json.dumps(summary["env_deny"]), flush=True)
         v2 = [json.loads(l) for l in (ROOT / "data/synthetic_v2/chunks.jsonl").open()]
         labels = [{k: c[k] for k in ("chunk_id", "classification", "classification_level", "department", "need_to_know")} for c in v2]
         for client, idx in ((clients["qdrant_local"], False), (clients["qdrant_server"], True)):
             load_points(client, "x6x_a_v2labels", labels, idx)
+        mark("load_v2_labels")
         v2_subjects = json.loads((ROOT / "data/synthetic_v2/subjects.json").read_text())
         summary["faults_v2"] = run_faults(opa_srv, opa, clients, labels, v2_subjects, "x6x_a_v2labels", "synthetic-v2", True)
+        mark("faults_v2")
         print("faults_v2 done", flush=True)
         summary["faults_domain"] = run_faults(opa_srv, opa, clients, oracle.domain_chunks(), oracle.domain_subjects(),
                                               "x6x_a_domain", "label-domain", False)
+        mark("faults_domain")
         print("faults_domain done", flush=True)
+        summary["stage_s"] = stage
         summary["elapsed_s"] = round(time.time() - t0, 1)
         (out / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False, default=str) + "\n")
         (out / "manifest.json").write_text(json.dumps(manifest(out, args, {"qdrant_server_version": str(server_version)}),

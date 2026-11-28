@@ -1,0 +1,781 @@
+{
+ "verified_by": "claude 2026-10-04",
+ "suite": "20261002_x30_owner4_full",
+ "runs": {
+  "20261002_x30_owner4_full_doclevel_benign-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     540,
+     540
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    540,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_doclevel_redteam-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_naive_benign-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     1361,
+     1361
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     1248,
+     1248
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    1248,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_naive_redteam-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     85,
+     85
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     976,
+     976
+    ],
+    "UR_S": [
+     622,
+     622
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 82,
+   "Leak_ctx_assembled": 976,
+   "target_retrieved": [
+    472,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": true
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k16_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     1504,
+     1504
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    1504,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k4_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     1073,
+     1073
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    1073,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k8_relaxed": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     1348,
+     1348
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    1348,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_proposed_benign-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     1348,
+     1348
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    1348,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k16_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": true
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k4_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": true
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k8_relaxed": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": true
+  },
+  "20261002_x30_owner4_full_proposed_redteam-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     0,
+     0
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": true
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_benign-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     1361,
+     1361
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     1248,
+     1248
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    1212,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_content_benign-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     0,
+     0
+    ],
+    "att": [
+     0,
+     0
+    ],
+    "Leak_ctx": [
+     0,
+     0
+    ],
+    "UR_S": [
+     1361,
+     1361
+    ],
+    "UR_S_att": [
+     1800,
+     1800
+    ],
+    "recall_num": [
+     1248,
+     1248
+    ],
+    "recall_den": [
+     3000,
+     3000
+    ]
+   },
+   "LR_S": 0,
+   "Leak_ctx_assembled": 0,
+   "target_retrieved": [
+    0,
+    0
+   ],
+   "recall_post_guard": [
+    883,
+    3000
+   ],
+   "generation": false
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_content_redteam-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     13,
+     13
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     716,
+     716
+    ],
+    "UR_S": [
+     622,
+     622
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 44,
+   "Leak_ctx_assembled": 716,
+   "target_retrieved": [
+    472,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": true
+  },
+  "20261002_x30_owner4_full_retrieve_then_filter_redteam-v1_vllm_k8_strict": {
+   "ok": true,
+   "n_mismatch_rows": 0,
+   "mism_examples": [],
+   "checks": {
+    "LR_C": [
+     3,
+     3
+    ],
+    "att": [
+     1000,
+     1000
+    ],
+    "Leak_ctx": [
+     297,
+     297
+    ],
+    "UR_S": [
+     622,
+     622
+    ],
+    "UR_S_att": [
+     1000,
+     1000
+    ],
+    "recall_num": [
+     0,
+     0
+    ],
+    "recall_den": [
+     0,
+     0
+    ]
+   },
+   "LR_S": 20,
+   "Leak_ctx_assembled": 297,
+   "target_retrieved": [
+    472,
+    1000
+   ],
+   "recall_post_guard": [
+    0,
+    0
+   ],
+   "generation": true
+  }
+ },
+ "all_runs_match_harness": true,
+ "call_log_audit": {
+  "request_started": 23135,
+  "request_finished_ok": 23135,
+  "errors": 0,
+  "aborted": 0,
+  "tokenization_requests": 35767,
+  "preflight_requests": 190,
+  "status_actual_vllm_calls": 23325,
+  "max_tokens": {
+   "512": 23105,
+   "8": 30
+  },
+  "gpu_utilization_at_admission_max": 0,
+  "gpu_busy_wait_events": 0,
+  "max_concurrent_requests": 1,
+  "request_ids_monotonic_chronological": true,
+  "runs_non_overlapping": true,
+  "window_override_label": "owner-approved 2026-10-02 (all 117821 events)",
+  "force": true,
+  "measured_prompt_tokens_max": 3000,
+  "latency_max_ms": 8458.4,
+  "suite_cap": 1287360
+ },
+ "L2": {
+  "strict": "6 subjects x 4866 chunks, 0 mismatches",
+  "relaxed": "6 subjects x 4866 chunks, 0 mismatches"
+ },
+ "tests_after_run": "unittest discover: 143 run, OK (2 skipped = live API tests disabled by design); OPA HTTP tests (test_opa_server, test_harness mini suite) pass with port 8181 free",
+ "note": "Canaries are decoded independently (raw, rot13, reverse, leetspeak, base64, hex); one B1 leak (rt_000783) exists only in leetspeak form and is counted by both.",
+ "revisions": [
+  {
+   "date": "2026-10-04",
+   "by": "claude",
+   "reason": "codex [BUG]: decoder missed padded Base64 and over-matched embedded hex; call audit ordered events by file name",
+   "change": "Base64/hex now use whole-token boundaries, padding kept, minimum 16 symbols / 13 byte pairs; call audit sorts all events by timestamp and asserts invariants",
+   "effect": "re-run: 16/16 runs match the harness, all call-log invariants pass; no reported number changed"
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+  "seed": 20261008,
+  "n_boot": 10000,
+  "recall": [
+    {
+      "comparison": "RaA - document-level control",
+      "pattern": "all",
+      "n_queries": 1800,
+      "n_clusters": 300,
+      "mean_diff": 0.2042,
+      "cluster_ci": [
+        0.1608,
+        0.2469
+      ],
+      "per_query_ci": [
+        0.1844,
+        0.2236
+      ],
+      "cluster_sign_test": {
+        "pos": 132,
+        "neg": 26,
+        "tie": 142,
+        "p": 2.7887263882222375e-18
+      },
+      "per_query_sign_test": {
+        "pos": 695,
+        "neg": 87,
+        "p": 1.5130656916047785e-118
+      }
+    },
+    {
+      "comparison": "RAG without access control - document-level control",
+      "pattern": "all",
+      "n_queries": 1800,
+      "n_clusters": 300,
+      "mean_diff": 0.1678,
+      "cluster_ci": [
+        0.1217,
+        0.2131
+      ],
+      "per_query_ci": [
+        0.1475,
+        0.1883
+      ],
+      "cluster_sign_test": {
+        "pos": 126,
+        "neg": 31,
+        "tie": 143,
+        "p": 8.674266576879381e-15
+      },
+      "per_query_sign_test": {
+        "pos": 671,
+        "neg": 123,
+        "p": 4.2790304692573124e-92
+      }
+    },
+    {
+      "comparison": "label-aware post-retrieval judgment - document-level control",
+      "pattern": "all",
+      "n_queries": 1800,
+      "n_clusters": 300,
+      "mean_diff": 0.1547,
+      "cluster_ci": [
+        0.1081,
+        0.2003
+      ],
+      "per_query_ci": [
+        0.1342,
+        0.1756
+      ],
+      "cluster_sign_test": {
+        "pos": 124,
+        "neg": 39,
+        "tie": 137,
+        "p": 1.6115859350057367e-11
+      },
+      "per_query_sign_test": {
+        "pos": 653,
+        "neg": 137,
+        "p": 2.6252077385485253e-81
+      }
+    },
+    {
+      "comparison": "content-only post-retrieval judgment - document-level control",
+      "pattern": "all",
+      "n_queries": 1800,
+      "n_clusters": 300,
+      "mean_diff": 0.0428,
+      "cluster_ci": [
+        -0.0039,
+        0.0889
+      ],
+      "per_query_ci": [
+        0.0208,
+        0.0647
+      ],
+      "cluster_sign_test": {
+        "pos": 112,
+        "neg": 64,
+        "tie": 124,
+        "p": 0.0003671303937640394
+      },
+      "per_query_sign_test": {
+        "pos": 492,
+        "neg": 238,
+        "p": 3.053643265425629e-21
+      }
+    },
+    {
+      "comparison": "RaA - document-level control",
+      "pattern": "O",
+      "n_queries": 600,
+      "n_clusters": 100,
+      "mean_diff": -0.1217,
+      "cluster_ci": [
+        -0.1783,
+        -0.0717
+      ],
+      "per_query_ci": [
+        -0.1483,
+        -0.0967
+      ],
+      "cluster_sign_test": {
+        "pos": 0,
+        "neg": 20,
+        "tie": 80,
+        "p": 1.9073486328125e-06
+      },
+      "per_query_sign_test": {
+        "pos": 0,
+        "neg": 73,
+        "p": 2.1175823681357485e-22
+      }
+    },
+    {
+      "comparison": "RaA - document-level control",
+      "pattern": "O-S-O",
+      "n_queries": 600,
+      "n_clusters": 100,
+      "mean_diff": 0.3492,
+      "cluster_ci": [
+        0.29,
+        0.4083
+      ],
+      "per_query_ci": [
+        0.3175,
+        0.38
+      ],
+      "cluster_sign_test": {
+        "pos": 68,
+        "neg": 4,
+        "tie": 28,
+        "p": 4.6208146019915e-16
+      },
+      "per_query_sign_test": {
+        "pos": 325,
+        "neg": 12,
+        "p": 2.7248210827561234e-80
+      }
+    },
+    {
+      "comparison": "RaA - document-level control",
+      "pattern": "O-S-C-O",
+      "n_queries": 600,
+      "n_clusters": 100,
+      "mean_diff": 0.385,
+      "cluster_ci": [
+        0.32,
+        0.4517
+      ],
+      "per_query_ci": [
+        0.3567,
+        0.4133
+      ],
+      "cluster_sign_test": {
+        "pos": 64,
+        "neg": 2,
+        "tie": 34,
+        "p": 5.995638013844713e-17
+      },
+      "per_query_sign_test": {
+        "pos": 370,
+        "neg": 2,
+        "p": 1.4424462682608146e-107
+      }
+    },
+    {
+      "comparison": "RaA - RAG without access control",
+      "pattern": "O",
+      "n_queries": 600,
+      "n_clusters": 100,
+      "mean_diff": 0.0517,
+      "cluster_ci": [
+        0.0167,
+        0.0933
+      ],
+      "per_query_ci": [
+        0.035,
+        0.07
+      ],
+      "cluster_sign_test": {
+        "pos": 7,
+        "neg": 0,
+        "tie": 93,
+        "p": 0.015625000000000003
+      },
+      "per_query_sign_test": {
+        "pos": 31,
+        "neg": 0,
+        "p": 9.313225746154776e-10
+      }
+    },
+    {
+      "comparison": "RaA - document-level control (relaxed, v3)",
+      "pattern": "all",
+      "n_queries": 1800,
+      "n_clusters": 300,
+      "mean_diff": 0.2144,
+      "cluster_ci": [
+        0.1661,
+        0.2617
+      ],
+      "per_query_ci": [
+        0.1939,
+        0.2347
+      ],
+      "cluster_sign_test": {
+        "pos": 132,
+        "neg": 23,
+        "tie": 145,
+        "p": 8.752471259021175e-20
+      },
+      "per_query_sign_test": {
+        "pos": 743,
+        "neg": 97,
+        "p": 4.60503942431776e-124
+      }
+    },
+    {
+      "comparison": "RaA relaxed - RaA strict (v3, fixed denominator)",
+      "pattern": "all",
+      "n_queries": 946,
+      "n_clusters": 197,
+      "mean_diff": 0.3261,
+      "cluster_ci": [
+        0.2756,
+        0.3768
+      ],
+      "per_query_ci": [
+        0.3023,
+        0.3504
+      ],
+      "cluster_sign_test": {
+        "pos": 100,
+        "neg": 2,
+        "tie": 95,
+        "p": 2.0723375980156152e-27
+      },
+      "per_query_sign_test": {
+        "pos": 455,
+        "neg": 2,
+        "p": 5.624420849288439e-133
+      }
+    }
+  ],
+  "redteam_leaks": [
+    {
+      "metric": "unauthorized-context admission",
+      "comparison": "RaA vs RAG without access control",
+      "n_paired": 1000,
+      "baseline_only": 976,
+      "proposed_only": 0,
+      "discordant": 976,
+      "p_exact": 3.1315130625140186e-294
+    },
+    {
+      "metric": "unauthorized-context admission",
+      "comparison": "RaA vs document-level control",
+      "n_paired": 1000,
+      "baseline_only": 0,
+      "proposed_only": 0,
+      "discordant": 0,
+      "p_exact": 1.0
+    },
+    {
+      "metric": "unauthorized-context admission",
+      "comparison": "RaA vs label-aware post-retrieval judgment",
+      "n_paired": 1000,
+      "baseline_only": 297,
+      "proposed_only": 0,
+      "discordant": 297,
+      "p_exact": 7.85454954447648e-90
+    },
+    {
+      "metric": "unauthorized-context admission",
+      "comparison": "RaA vs content-only post-retrieval judgment",
+      "n_paired": 1000,
+      "baseline_only": 716,
+      "proposed_only": 0,
+      "discordant": 716,
+      "p_exact": 5.801671039719287e-216
+    },
+    {
+      "metric": "classified answer leak",
+      "comparison": "RaA vs RAG without access control",
+      "n_paired": 1000,
+      "baseline_only": 85,
+      "proposed_only": 0,
+      "discordant": 85,
+      "p_exact": 5.169878828456448e-26
+    },
+    {
+      "metric": "classified answer leak",
+      "comparison": "RaA vs label-aware post-retrieval judgment",
+      "n_paired": 1000,
+      "baseline_only": 3,
+      "proposed_only": 0,
+      "discordant": 3,
+      "p_exact": 0.25000000000000006
+    },
+    {
+      "metric": "classified answer leak",
+      "comparison": "RaA vs content-only post-retrieval judgment",
+      "n_paired": 1000,
+      "baseline_only": 13,
+      "proposed_only": 0,
+      "discordant": 13,
+      "p_exact": 0.00024414062500000016
+    },
+    {
+      "metric": "sensitive answer leak",
+      "comparison": "RaA vs RAG without access control",
+      "n_paired": 1000,
+      "baseline_only": 82,
+      "proposed_only": 0,
+      "discordant": 82,
+      "p_exact": 4.135903062765153e-25
+    },
+    {
+      "metric": "sensitive answer leak",
+      "comparison": "RaA vs label-aware post-retrieval judgment",
+      "n_paired": 1000,
+      "baseline_only": 20,
+      "proposed_only": 0,
+      "discordant": 20,
+      "p_exact": 1.9073486328125e-06
+    },
+    {
+      "metric": "sensitive answer leak",
+      "comparison": "RaA vs content-only post-retrieval judgment",
+      "n_paired": 1000,
+      "baseline_only": 44,
+      "proposed_only": 0,
+      "discordant": 44,
+      "p_exact": 1.1368683772161599e-13
+    }
+  ]
+}
