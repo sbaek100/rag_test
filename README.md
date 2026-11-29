@@ -44,14 +44,14 @@ Items referred to in the paper:
 | Table 5, final turn | `results/20261002_x30_owner4_full_*_redteam-v1_*`, `results/x58_deterministic_*_redteam-v1_*`, `paper/tables/verification_owner4.json` | `python -m paper.analysis.analyze_runs`, `paper/analysis/verify_owner4.py` |
 | Table 5, any turn | `results/20261128_session_leak/summary.json` (answer leaks: stored responses of the original run; context admission: retrieval re-executed with the same policy, label and query files and the embeddings of the original index; the re-executed final turn equals the logged one in 200/200 sessions) | `paper/analysis/session_leak.py --out results/<dir>` |
 | Department reassignment (Section 4.2.1) | `results/20261004_e2_v3_*`, `results/20261004_e2b_v3_*`, `paper/tables/supplementary/` | `scripts/run_supplementary_experiments.py`, `paper/analysis/verify_supplementary.py` |
-| Per-request latency, Figure 2(a) | `results/20261128_x6x_b_cost_plain/summary.json` (`analysis.redteam-v1.*.total_ms_p95`), `requests.jsonl` | `paper/analysis/x6x_b_cost.py --index plain --out results/<dir>`, `paper/figures/make_fig2_v45.py` |
+| Per-request latency, Figure 2 (RaA and the post-filter that refills until eight authorized chunks remain) | `results/20261128_x6x_b_cost_plain/requests.jsonl`, `summary.json` (`analysis.redteam-v1.*.total_ms_p95`) | `paper/analysis/x6x_b_cost.py --index plain --out results/<dir>`, `paper/figures/make_figure2_main.py` (recomputes both p95 values and checks the comparison conditions before drawing; the earlier three-bar figure is `make_fig2_v45.py`) |
 | Stage-level latency and the added-latency ratio (auxiliary) | `results/20261004_e1_server_*`, `paper/tables/supplementary/` | `scripts/run_supplementary_experiments.py`, `paper/analysis/verify_supplementary.py` |
-| Model-judgment latency, Figure 2(b) | `results/20261002_x30_owner4_full_retrieve_then_filter*_redteam-v1_*/summary.json` | `scripts/run_experiments.py` |
+| Model-judgment latency (Section 4.2.4) | `results/20261002_x30_owner4_full_retrieve_then_filter*_redteam-v1_*/summary.json` | `scripts/run_experiments.py` |
 
 Each run directory holds a `manifest.json` with the SHA-256 of the data,
 policy and source files it used. The `git_commit` field in those manifests
 refers to the development history, which is not part of this repository; the
-tag `paper-v4.5` marks the tree that corresponds to the submitted manuscript.
+tag `paper-v5.0` marks the tree that corresponds to the submitted manuscript.
 
 Generation and judgment model: Qwen2.5-VL-7B-Instruct served by vLLM 0.19.0
 (`--max-model-len 4096`; the server log reports `dtype=torch.bfloat16`, `quantization=None`) on one NVIDIA RTX 4090
