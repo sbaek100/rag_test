@@ -36,6 +36,11 @@ Items referred to in the paper:
 
 ## Tables and figures of the paper
 
+Detail that the manuscript tables leave out (full settings, pair counts of the
+fault injection by policy, recall gains with confidence intervals, final-turn and
+any-turn counts) is in [`paper/supplement_tables.md`](paper/supplement_tables.md)
+(Tables S1–S4).
+
 | Paper item | Result files | Produced by |
 |---|---|---|
 | Table 3 (injected filter faults); the 58,392-pair and 46,080-pair checks; 14 malformed labels | `results/20261128_x6x_a_boundary/summary.json` (`faults_v2`, `faults_domain`, `domain`, `malformed`), `paper/tables/fault_injection.json` | `paper/analysis/x6x_a_boundary.py --out results/<dir>` (copy `oracle_domain.csv` into `<dir>` first), `paper/analysis/fault_injection.py` |
@@ -51,7 +56,7 @@ Items referred to in the paper:
 Each run directory holds a `manifest.json` with the SHA-256 of the data,
 policy and source files it used. The `git_commit` field in those manifests
 refers to the development history, which is not part of this repository; the
-tag `paper-v5.0` marks the tree that corresponds to the submitted manuscript.
+tag `paper-v5.2` marks the tree that corresponds to the submitted manuscript.
 
 Generation and judgment model: Qwen2.5-VL-7B-Instruct served by vLLM 0.19.0
 (`--max-model-len 4096`; the server log reports `dtype=torch.bfloat16`, `quantization=None`) on one NVIDIA RTX 4090
